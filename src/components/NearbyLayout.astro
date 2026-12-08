@@ -1,0 +1,47 @@
+---
+import '../styles/global.css';
+import GuideFooter from './GuideFooter.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  photo?: string;
+  structuredData: object;
+}
+
+const { title, description, photo, structuredData } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en-PH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical.href} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical.href} />
+    {photo && <meta property="og:image" content={new URL(photo, Astro.site).href} />}
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')} />
+  </head>
+  <body id="top" class="antialiased">
+    <header class="bg-charcoal py-5 text-white">
+      <div class="shell flex flex-wrap items-center justify-between gap-4">
+        <a class="rounded-full bg-white px-4 py-3" href="/" aria-label="TriNoma visitor guide home">
+          <img src="/logo.svg" width="178" height="40" alt="TriNoma Visitor Guide" />
+        </a>
+        <nav class="flex flex-wrap gap-5 text-sm font-bold" aria-label="Primary navigation">
+          <a class="hover:underline" href="/#visit">Plan</a>
+          <a class="hover:underline" href="/#arrive">Arrive</a>
+          <a class="text-lime hover:underline" href="/nearby/">Nearby</a>
+        </nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <GuideFooter />
+  </body>
+</html>

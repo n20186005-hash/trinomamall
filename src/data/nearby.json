@@ -1,0 +1,563 @@
+[
+  {
+    "slug": "ayala-malls-vertis-north",
+    "name": "Ayala Malls Vertis North",
+    "area": "North Triangle",
+    "kind": "Retail",
+    "address": "North Avenue, Vertis North",
+    "operator": "Ayala Malls",
+    "arrival": "Use the North Avenue side of TriNoma and follow the signed pedestrian route into Vertis North.",
+    "visit": "Make this the second indoor stop of a North Triangle mall day. Start with the directory and pick a meal or cinema session before crossing over.",
+    "source": "https://www.ayalamalls.com/main/malls/ayala-vertis-north",
+    "hours": "",
+    "fee": "",
+    "photo": null,
+    "rating": null
+  },
+  {
+    "slug": "sm-city-north-edsa",
+    "name": "SM City North EDSA",
+    "area": "North Triangle",
+    "kind": "Retail",
+    "address": "EDSA corner North Avenue",
+    "operator": "SM Supermalls",
+    "arrival": "Follow signs from TriNoma to the pedestrian crossing toward SM North EDSA.",
+    "visit": "Pick your destination building before entering. The Main Mall and The Annex have different directories, and the Sky Garden is the outdoor section.",
+    "source": "https://www.smsupermalls.com/mall-directory/sm-city-north-edsa",
+    "hours": "",
+    "fee": "",
+    "photo": null,
+    "rating": null
+  },
+  {
+    "slug": "ninoy-aquino-parks-and-wildlife-center",
+    "name": "Ninoy Aquino Parks & Wildlife Center",
+    "area": "Diliman",
+    "kind": "Park",
+    "address": "Quezon Avenue, Diliman",
+    "operator": "DENR Biodiversity Management Bureau",
+    "arrival": "Take a ride toward the Quezon Avenue entrance and name the park gate to your driver.",
+    "visit": "Start with the park paths around the lagoon. Allow time to walk back to the same entrance, especially if arranging pickup.",
+    "source": "https://quezoncity.gov.ph/place/ninoy-aquino-parks-and-wildlife-center/",
+    "hours": "Daily, 7 AM–5 PM",
+    "fee": "₱30 adults; ₱15 students. Free for seniors and children under 7.",
+    "photo": {
+      "url": "/images/nearby/ninoy-aquino-parks-and-wildlife-center.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/Wildlife.png"
+    },
+    "rating": {
+      "score": 3.5,
+      "count": 115,
+      "url": "https://www.tripadvisor.com.ph/Attraction_Review-g298574-d1772107-Reviews-Ninoy_Aquino_Parks_and_Wildlife_Center-Quezon_City_Metro_Manila_Luzon.html",
+      "source": "Tripadvisor",
+      "checked": "2026-12-08"
+    }
+  },
+  {
+    "slug": "quezon-memorial-circle",
+    "name": "Quezon Memorial Circle",
+    "area": "Diliman",
+    "kind": "Park",
+    "address": "Elliptical Road, Barangay Central",
+    "operator": "Quezon Memorial Circle Administration Office",
+    "arrival": "Use a signed pedestrian underpass from the City Hall or Philcoa side. Elliptical Road carries fast traffic.",
+    "visit": "Walk the park first, then choose the shrine or a museum. Indoor venues have separate schedules.",
+    "source": "https://quezoncity.gov.ph/place/quezon-memorial-circle/",
+    "hours": "Daily, 5 AM–10 PM",
+    "fee": "Free park entry",
+    "photo": {
+      "url": "/images/nearby/quezon-memorial-circle.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/QMC-1.png"
+    },
+    "rating": {
+      "score": 3.9,
+      "count": 415,
+      "url": "https://www.tripadvisor.com/Attractions-g298574-Activities-c57-t70-Quezon_City_Metro_Manila_Luzon.html",
+      "source": "Tripadvisor",
+      "checked": "2026-12-08"
+    }
+  },
+  {
+    "slug": "quezon-memorial-shrine-museo-ni-manuel-quezon",
+    "name": "Quezon Memorial Shrine & Museo ni Manuel Quezon",
+    "area": "Diliman",
+    "kind": "Museum",
+    "address": "Inside Quezon Memorial Circle",
+    "operator": "National Historical Commission of the Philippines",
+    "arrival": "Enter the Circle by underpass and follow the central axis to the three pylons.",
+    "visit": "Look up at the three figures crowning the pylons before heading downstairs to the museum about Quezon’s life.",
+    "source": "https://quezoncity.gov.ph/place/quezon-memorial-shrine-museo-ni-manuel-quezon/",
+    "hours": "Tuesday–Sunday, 9 AM–4 PM",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/quezon-memorial-shrine-museo-ni-manuel-quezon.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/QCM_2.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "presidential-car-museum",
+    "name": "Presidential Car Museum",
+    "area": "Diliman",
+    "kind": "Museum",
+    "address": "Inside Quezon Memorial Circle",
+    "operator": "National Historical Commission of the Philippines",
+    "arrival": "Enter the Circle and follow the dedicated Presidential Car Museum pin to its own building.",
+    "visit": "Compare the restored vehicles by presidency. Read the labels for provenance before circling back to the cars that interest you most.",
+    "source": "https://quezoncity.gov.ph/place/presidential-car-museum/",
+    "hours": "Tuesday–Sunday, 9 AM–5 PM",
+    "fee": "Free",
+    "photo": {
+      "url": "/images/nearby/presidential-car-museum.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/v-1.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "quezon-heritage-house-manuel-l-quezon",
+    "name": "Quezon Heritage House",
+    "area": "Diliman",
+    "kind": "Museum",
+    "address": "Inside Quezon Memorial Circle",
+    "operator": "Quezon City Government",
+    "arrival": "Take the underpass into the Circle and walk to the house museum using its own location pin.",
+    "visit": "The house brings domestic scale to the presidential history of the Circle. Look for period furniture and details retained when the house was relocated.",
+    "source": "https://quezoncity.gov.ph/place/quezon-heritage-house-manuel-l-quezon/",
+    "hours": "By appointment",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/quezon-heritage-house-manuel-l-quezon.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/Quezon-Heritage-House.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "bahay-modernismo",
+    "name": "Bahay Modernismo",
+    "area": "Diliman",
+    "kind": "Museum",
+    "address": "Inside Quezon Memorial Circle",
+    "operator": "Quezon City Tourism Department",
+    "arrival": "Once inside the Circle, follow the museum pin to the midcentury house.",
+    "visit": "Give the architecture as much time as the exhibition. Pause outside to read the house as a whole before looking closely at its interiors.",
+    "source": "https://quezoncity.gov.ph/place/bahay-modernismo/",
+    "hours": "Tuesday–Sunday, 9 AM–4 PM",
+    "fee": "Free",
+    "photo": {
+      "url": "/images/nearby/bahay-modernismo.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2025/07/bhy_cover.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "bantayog-ng-mga-bayani",
+    "name": "Bantayog ng mga Bayani",
+    "area": "Diliman",
+    "kind": "Memorial",
+    "address": "Quezon Avenue corner EDSA",
+    "operator": "Bantayog ng mga Bayani Foundation",
+    "arrival": "Ride MRT-3 one stop to Quezon Avenue, then use the signed pedestrian route to the memorial compound.",
+    "visit": "Read the names on the Wall of Remembrance before continuing to the monument. Ask about museum access separately.",
+    "source": "https://quezoncity.gov.ph/place/bantayog-ng-mga-bayani/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/bantayog-ng-mga-bayani.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/BANTAYOG-1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "university-of-the-philippines-academic-oval",
+    "name": "UP Academic Oval",
+    "area": "Diliman",
+    "kind": "Walk",
+    "address": "UP Diliman campus",
+    "operator": "University of the Philippines Diliman",
+    "arrival": "Ask for a drop-off on the Academic Oval and use the campus walking lanes to complete your loop.",
+    "visit": "Walk the tree-lined academic circuit and use the open spaces as breaks between stops. The loop works best as a daylight outing.",
+    "source": "https://quezoncity.gov.ph/place/university-of-the-philippines-academic-oval/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/university-of-the-philippines-academic-oval.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/UP-Oval.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "up-vargas-museum",
+    "name": "UP Vargas Museum",
+    "area": "Diliman",
+    "kind": "Museum",
+    "address": "Roxas Avenue, UP Diliman",
+    "operator": "University of the Philippines Diliman",
+    "arrival": "Use a campus drop-off on Roxas Avenue near the museum, then continue on foot around the Oval.",
+    "visit": "Check the exhibition calendar first. Give the permanent collection and any temporary exhibition separate time rather than rushing both.",
+    "source": "https://quezoncity.gov.ph/place/up-vargas-museum/",
+    "hours": "Tuesday–Saturday, 9 AM–5 PM; holiday closures apply",
+    "fee": "₱50 general admission; reduced rates for eligible visitors",
+    "photo": {
+      "url": "/images/nearby/up-vargas-museum.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/vargas-1.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "the-oblation",
+    "name": "The Oblation at UP Diliman",
+    "area": "Diliman",
+    "kind": "Monument",
+    "address": "Quezon Hall, UP Diliman",
+    "operator": "University of the Philippines Diliman",
+    "arrival": "Enter from University Avenue and walk toward Quezon Hall.",
+    "visit": "View the sculpture from the University Avenue axis with Quezon Hall behind it. Continue around the Oval after taking in the forecourt.",
+    "source": "https://quezoncity.gov.ph/place/the-oblation/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/the-oblation.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/OBLATION_1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "la-mesa-eco-park",
+    "name": "La Mesa Ecopark",
+    "area": "Fairview",
+    "kind": "Park",
+    "address": "La Mesa Dam Compound, Greater Lagro",
+    "operator": "Manila Water",
+    "arrival": "Set your ride destination to the public ecopark gate in Greater Lagro rather than the reservoir itself.",
+    "visit": "Treat this as a separate outdoor outing from North EDSA. Start early and choose a walking route that leaves time to return before closing.",
+    "source": "https://quezoncity.gov.ph/place/la-mesa-eco-park/",
+    "hours": "Tuesday–Sunday, 7 AM–4 PM",
+    "fee": "₱20 for non-residents; free for Quezon City residents",
+    "photo": {
+      "url": "/images/nearby/la-mesa-eco-park.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/10/la-mesa-ecopark-1.png"
+    },
+    "rating": {
+      "score": 3.9,
+      "count": 295,
+      "url": "https://www.tripadvisor.com/Attractions-g298574-Activities-c57-t70-Quezon_City_Metro_Manila_Luzon.html",
+      "source": "Tripadvisor",
+      "checked": "2026-12-08"
+    }
+  },
+  {
+    "slug": "melchora-tandang-sora-aquino-national-shrine",
+    "name": "Tandang Sora National Shrine",
+    "area": "Tandang Sora",
+    "kind": "Memorial",
+    "address": "Banlat Road, Barangay Tandang Sora",
+    "operator": "Quezon City Tourism Department",
+    "arrival": "Set the drop-off to the Banlat Road shrine rather than the larger avenue of the same name.",
+    "visit": "Start with the memorial grounds and the monument to Melchora Aquino, then allow separate time for the women’s museum.",
+    "source": "https://quezoncity.gov.ph/place/melchora-tandang-sora-aquino-national-shrine/",
+    "hours": "Tuesday–Sunday, 9 AM–4 PM",
+    "fee": "Free",
+    "photo": {
+      "url": "/images/nearby/melchora-tandang-sora-aquino-national-shrine.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/Tandang-Sora-1.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "tandang-sora-womens-museum",
+    "name": "Tandang Sora Women’s Museum",
+    "area": "Tandang Sora",
+    "kind": "Museum",
+    "address": "Tandang Sora National Shrine, Banlat Road",
+    "operator": "Quezon City Tourism Department",
+    "arrival": "Use the Banlat Road shrine entrance and continue to the museum building.",
+    "visit": "Set aside time to read how the exhibits connect women’s roles in revolution and peacebuilding with their roles in public life.",
+    "source": "https://quezoncity.gov.ph/place/tandang-sora-womens-museum/",
+    "hours": "Tuesday–Sunday, 9 AM–4 PM",
+    "fee": "₱50 general admission; free with valid ID for Quezon City residents, seniors and visitors with disabilities",
+    "photo": {
+      "url": "/images/nearby/tandang-sora-womens-museum.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2025/07/tandangsora1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "ang-sigaw-ng-pugad-lawin",
+    "name": "Ang Sigaw ng Pugad Lawin",
+    "area": "Project 8",
+    "kind": "Memorial",
+    "address": "Seminary Road, Barangay Bahay Toro, Project 8",
+    "operator": "Quezon City Tourism Department",
+    "arrival": "Use the Bahay Toro historical marker as your destination and arrange to be dropped on a local access street.",
+    "visit": "Read the inscription at the marker for its account of the 1896 uprising. Plan this as a short history stop on a northern Quezon City outing.",
+    "source": "https://quezoncity.gov.ph/place/ang-sigaw-ng-pugad-lawin/",
+    "hours": "Tuesday–Sunday, 9 AM–4 PM",
+    "fee": "Free",
+    "photo": {
+      "url": "/images/nearby/ang-sigaw-ng-pugad-lawin.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/Pugad-Lawin.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "diocesan-shrine-of-our-lady-of-mercy",
+    "name": "Diocesan Shrine of Our Lady of Mercy",
+    "area": "Novaliches",
+    "kind": "Church",
+    "address": "Quirino Highway, Novaliches",
+    "operator": "Diocese of Novaliches",
+    "arrival": "Request a drop-off near the church entrance on Quirino Highway and use designated crossings.",
+    "visit": "Look at the church frontage and leave time for quiet prayer. Coordinate your arrival around parish service times.",
+    "source": "https://quezoncity.gov.ph/place/diocesan-shrine-of-our-lady-of-mercy/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/diocesan-shrine-of-our-lady-of-mercy.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/03/Diocesan.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "basilica-minore-de-santuario-de-san-pedro-bautista",
+    "name": "San Pedro Bautista Basilica",
+    "area": "San Francisco del Monte",
+    "kind": "Church",
+    "address": "San Pedro Bautista Street, San Francisco del Monte",
+    "operator": "Franciscan parish of San Pedro Bautista",
+    "arrival": "Use San Pedro Bautista Street as the last leg of the trip from North EDSA.",
+    "visit": "See the basilica frontage and church interior when open. Time the visit around Mass if your priority is architectural detail.",
+    "source": "https://quezoncity.gov.ph/place/basilica-minore-de-santuario-de-san-pedro-bautista/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/basilica-minore-de-santuario-de-san-pedro-bautista.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/BASILICA.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "sto-domingo-church",
+    "name": "Santo Domingo Church",
+    "area": "Santa Mesa Heights",
+    "kind": "Church",
+    "address": "Quezon Avenue, Santa Mesa Heights",
+    "operator": "Dominican Province of the Philippines",
+    "arrival": "Approach from Quezon Avenue and use a signed crossing if arriving on the opposite side.",
+    "visit": "Give the church façade and sanctuary separate time. The shrine is associated with Our Lady of La Naval de Manila.",
+    "source": "https://quezoncity.gov.ph/place/sto-domingo-church/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/sto-domingo-church.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/03/STO-DOMINGO-1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-shrine-of-our-lady-of-lourdes",
+    "name": "National Shrine of Our Lady of Lourdes",
+    "area": "Santa Mesa Heights",
+    "kind": "Church",
+    "address": "Kanlaon Street, Santa Mesa Heights",
+    "operator": "Order of Friars Minor Capuchin",
+    "arrival": "Use the Kanlaon Street entrance by car or a short local ride from Quezon Avenue.",
+    "visit": "Visit the shrine as a quiet stop with time for the devotional areas. Check the service schedule if you want to attend Mass.",
+    "source": "https://quezoncity.gov.ph/place/national-shrine-of-our-lady-of-lourdes/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/national-shrine-of-our-lady-of-lourdes.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/03/LOURDES1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-shrine-of-our-lady-of-mount-carmel-parish",
+    "name": "National Shrine of Our Lady of Mount Carmel",
+    "area": "New Manila",
+    "kind": "Church",
+    "address": "Broadway Avenue, New Manila",
+    "operator": "Discalced Carmelite Friars",
+    "arrival": "Ride via MRT-3 Cubao and transfer to LRT-2 for Gilmore, or set your drop-off to Broadway Avenue.",
+    "visit": "Pause at the frontage before entering the church. Build this into a New Manila visit with room around scheduled services.",
+    "source": "https://quezoncity.gov.ph/place/national-shrine-of-our-lady-of-mount-carmel-parish/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/national-shrine-of-our-lady-of-mount-carmel-parish.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/03/MT.-CARMEL-2.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "mira-nila-heritage-house-and-library",
+    "name": "Mira-Nila Heritage House & Library",
+    "area": "Cubao",
+    "kind": "Heritage house",
+    "address": "26 Mariposa Street, Bagong Lipunan",
+    "operator": "Benitez-Tirona MiraNila Foundation",
+    "arrival": "Use the Mariposa Street street number for drop-off and confirm your booked arrival time before leaving TriNoma.",
+    "visit": "Reserve a visit for the Benitez family’s preserved prewar house. Look at the Italianate façade, then compare the interiors with the garden setting.",
+    "source": "https://quezoncity.gov.ph/place/mira-nila-heritage-house-and-library/",
+    "hours": "Monday–Saturday, by appointment, 8 AM–5 PM",
+    "fee": "₱400 per visitor",
+    "photo": {
+      "url": "/images/nearby/mira-nila-heritage-house-and-library.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/mira1.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "gateway-gallery",
+    "name": "Gateway Gallery",
+    "area": "Cubao",
+    "kind": "Gallery",
+    "address": "5th floor, Gateway Tower, General Aguinaldo Avenue, Araneta City",
+    "operator": "J. Amado Araneta Foundation",
+    "arrival": "Ride MRT-3 to Araneta Center–Cubao and follow directions to Gateway Tower from the mall complex.",
+    "visit": "Allow time to read the historical paintings and captions in the gallery. Use the current exhibition calendar to plan a second stop in Cubao.",
+    "source": "https://quezoncity.gov.ph/place/gateway-gallery/",
+    "hours": "Daily, 10 AM–6 PM",
+    "fee": "Free",
+    "photo": {
+      "url": "/images/nearby/gateway-gallery.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/Gateway1.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "ateneo-art-gallery",
+    "name": "Ateneo Art Gallery",
+    "area": "Loyola Heights",
+    "kind": "Gallery",
+    "address": "Areté, Ateneo de Manila University, Katipunan Avenue",
+    "operator": "Ateneo de Manila University",
+    "arrival": "Use LRT-2 Katipunan and continue by local ride to the university entrance for Areté.",
+    "visit": "Check the exhibitions before going. Focus first on one gallery floor, then make time for any temporary exhibition that drew you to campus.",
+    "source": "https://quezoncity.gov.ph/place/ateneo-art-gallery/",
+    "hours": "Monday–Saturday, 9 AM–5 PM; Sunday, 9 AM–4 PM",
+    "fee": "₱50 general admission; eligible visitors enter free",
+    "photo": {
+      "url": "/images/nearby/ateneo-art-gallery.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/11/ateneo2.png"
+    },
+    "rating": null
+  },
+  {
+    "slug": "real-monasterio-de-la-purisima-conception-de-nuestra-madre-santa-clara-de-manila-and-church-of-our-lady-of-the-immaculate-conception",
+    "name": "Santa Clara Monastery",
+    "area": "Loyola Heights",
+    "kind": "Church",
+    "address": "Katipunan Avenue, Loyola Heights",
+    "operator": "",
+    "arrival": "Use the Santa Clara Monastery destination on Katipunan Avenue and request the public church entrance.",
+    "visit": "Keep the visit to the public church and devotional areas. Use quieter moments to appreciate the exterior without interrupting worship.",
+    "source": "https://quezoncity.gov.ph/place/real-monasterio-de-la-purisima-conception-de-nuestra-madre-santa-clara-de-manila-and-church-of-our-lady-of-the-immaculate-conception/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/real-monasterio-de-la-purisima-conception-de-nuestra-madre-santa-clara-de-manila-and-church-of-our-lady-of-the-immaculate-conception.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/03/STA-CLARA-1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "welcome-rotonda-mabuhay-rotunda",
+    "name": "Welcome Rotonda",
+    "area": "Quezon City–Manila boundary",
+    "kind": "Monument",
+    "address": "Quezon Avenue and España Boulevard",
+    "operator": "",
+    "arrival": "Approach on a local trip along Quezon Avenue and view the monument from a public sidewalk.",
+    "visit": "This boundary landmark works as a short sightseeing stop on the way between Quezon City and Manila. Keep to the perimeter sidewalks.",
+    "source": "https://quezoncity.gov.ph/place/welcome-rotonda-mabuhay-rotunda/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/welcome-rotonda-mabuhay-rotunda.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/WELCOME_1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "edsa-people-power-monument",
+    "name": "EDSA People Power Monument",
+    "area": "White Plains",
+    "kind": "Monument",
+    "address": "EDSA corner White Plains Avenue",
+    "operator": "National Historical Commission of the Philippines",
+    "arrival": "Request a drop-off on an accessible side street near White Plains Avenue and walk to the public vantage point.",
+    "visit": "Read the sculptural grouping as a whole before looking at individual figures. Pair this with the EDSA Shrine as two separate stops.",
+    "source": "https://quezoncity.gov.ph/place/edsa-people-power-monument/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/edsa-people-power-monument.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/02/EDSA-MONUMENT-1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "the-shrine-of-mary-queen-of-peace-edsa-shrine",
+    "name": "EDSA Shrine",
+    "area": "Ortigas",
+    "kind": "Church",
+    "address": "EDSA corner Ortigas Avenue",
+    "operator": "Archdiocese of Manila",
+    "arrival": "Ride MRT-3 to Ortigas and follow pedestrian access toward the EDSA and Ortigas junction.",
+    "visit": "Allow time for the shrine exterior and its connection to the People Power story. Work around the worship schedule for an interior visit.",
+    "source": "https://quezoncity.gov.ph/place/the-shrine-of-mary-queen-of-peace-edsa-shrine/",
+    "hours": "",
+    "fee": "",
+    "photo": {
+      "url": "/images/nearby/the-shrine-of-mary-queen-of-peace-edsa-shrine.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/03/EDSASHRINE-1.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "smart-araneta-coliseum",
+    "name": "Smart Araneta Coliseum",
+    "area": "Cubao",
+    "kind": "Arena",
+    "address": "General Roxas Avenue, Araneta City",
+    "operator": "Araneta City",
+    "arrival": "Ride MRT-3 to Araneta Center–Cubao and follow the entrance specified on your event ticket.",
+    "visit": "Plan around the event doors and your assigned gate. Save a nearby meal for before the show if you want to avoid post-event queues.",
+    "source": "https://quezoncity.gov.ph/qc-stops-for-your-next-trip/",
+    "hours": "",
+    "fee": "",
+    "photo": null,
+    "rating": null
+  },
+  {
+    "slug": "new-frontier-theater",
+    "name": "New Frontier Theater",
+    "area": "Cubao",
+    "kind": "Theater",
+    "address": "General Malvar Avenue, Araneta City",
+    "operator": "Araneta City",
+    "arrival": "Ride MRT-3 to Araneta Center–Cubao and continue through the complex to General Malvar Avenue.",
+    "visit": "Arrive with time to find your entrance and seat. Check the specific show schedule before committing to dinner plans.",
+    "source": "https://quezoncity.gov.ph/qc-stops-for-your-next-trip/",
+    "hours": "",
+    "fee": "",
+    "photo": null,
+    "rating": null
+  },
+  {
+    "slug": "farmers-market",
+    "name": "Farmers Market Cubao",
+    "area": "Cubao",
+    "kind": "Market",
+    "address": "General McArthur Avenue, Araneta City",
+    "operator": "Araneta City",
+    "arrival": "Walk from the MRT-3 Cubao station toward the market side of the Araneta City complex.",
+    "visit": "Start in the fresh produce aisles, then make a separate pass through the seafood section. Carry cash for small purchases.",
+    "source": "https://quezoncity.gov.ph/qc-stops-for-your-next-trip/",
+    "hours": "",
+    "fee": "",
+    "photo": null,
+    "rating": null
+  }
+]

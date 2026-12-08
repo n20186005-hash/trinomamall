@@ -1,0 +1,93 @@
+---
+import NearbyLayout from '../../components/NearbyLayout.astro';
+import places from '../../data/nearby.json';
+
+export function getStaticPaths() {
+  return places.map(place => ({ params: { slug: place.slug }, props: { place } }));
+}
+
+const { place } = Astro.props;
+const title = `${place.name} | TriNoma Nearby Guide`;
+const description = `Plan a visit to ${place.name} from TriNoma Mall, including where to go, how to arrive and what to see in ${place.area}.`;
+const query = encodeURIComponent(`${place.name}, ${place.address}, Metro Manila, Philippines`);
+const map = `https://www.google.com/maps/search/?api=1&query=${query}`;
+const directions = `https://www.google.com/maps/dir/?api=1&origin=TriNoma+Mall%2C+Quezon+City&destination=${query}`;
+const related = places.filter(other => other.area === place.area && other.slug !== place.slug).slice(0, 3);
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: place.name,
+  description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  address: `${place.address}, Metro Manila, Philippines`,
+  hasMap: map,
+  ...(place.photo && { image: new URL(place.photo.url, Astro.site).href }),
+};
+const visitNote = {
+  Church: 'Keep voices low and ask before taking indoor photographs, especially during services.',
+  Park: 'Bring water and allow enough daylight for the walk back to your gate.',
+  Museum: 'Check photography and group booking rules before visiting.',
+  Gallery: 'Check whether any rooms are closed between exhibitions.',
+  Arena: 'Check the event’s bag rules and use the gate printed on your ticket.',
+  Theater: 'Check the venue’s late seating and photography rules for your performance.',
+}[place.kind as 'Church' | 'Park' | 'Museum' | 'Gallery' | 'Arena' | 'Theater'];
+---
+<NearbyLayout {title} {description} photo={place.photo?.url} {structuredData}>
+  <section class="bg-canopy-900 py-14 text-white md:py-20">
+    <div class="shell">
+      <nav class="mb-6 flex flex-wrap gap-2 text-sm font-bold" aria-label="Breadcrumb">
+        <a class="text-lime hover:underline" href="/">TriNoma</a>
+        <span aria-hidden="true">/</span>
+        <a class="text-lime hover:underline" href="/nearby/">Nearby places</a>
+      </nav>
+      <div class:list={['grid items-center gap-10', place.photo && 'lg:grid-cols-2']}>
+        <div>
+          <p class="eyebrow !text-lime">{place.area} · {place.kind}</p>
+          <h1 class="section-title mt-4">{place.name}</h1>
+          <p class="mt-5 text-lg">{place.address}</p>
+          {place.rating && <p class="mt-3"><a class="underline" href={place.rating.url}>{place.rating.score}/5 from {place.rating.count.toLocaleString('en-PH')} reviews on {place.rating.source}</a><span class="ml-2 text-sm text-white/80">· Checked <time datetime={place.rating.checked}>8 Dec 2026</time></span></p>}
+          {place.hours && <p class="mt-2 text-white/85">{place.hours}</p>}
+          <a class="mt-6 inline-flex rounded-full bg-lime px-5 py-3 font-bold text-charcoal" href={map}>Open in Google Maps</a>
+        </div>
+        {place.photo && (
+          <figure>
+            <img class="photo-mask w-full object-cover" src={place.photo.url} alt={place.name} />
+            <figcaption class="mt-2 text-sm text-white/80"><a class="underline" href={place.photo.source}>Photo from Quezon City Government</a></figcaption>
+          </figure>
+        )}
+      </div>
+    </div>
+  </section>
+  <div class="shell grid gap-10 py-14 lg:grid-cols-[1.4fr_1fr]">
+    <div class="space-y-9">
+      <section>
+        <h2 class="font-display text-3xl">What to see</h2>
+        <p class="copy mt-3 leading-7">{place.visit}</p>
+      </section>
+      <section>
+        <h2 class="font-display text-3xl">Getting there from TriNoma</h2>
+        <p class="copy mt-3 leading-7">{place.arrival}</p>
+        <a class="mt-3 inline-block font-bold underline" href={directions}>Get directions from TriNoma</a>
+      </section>
+      {visitNote && <section><h2 class="font-display text-3xl">Before you go</h2><p class="copy mt-3 leading-7">{visitNote}</p></section>}
+      {related.length > 0 && <section>
+        <h2 class="font-display text-3xl">More places in {place.area}</h2>
+        <ul class="mt-4 space-y-3">
+          {related.map(other => <li><a class="font-bold underline" href={`/nearby/${other.slug}/`}>{other.name}</a></li>)}
+        </ul>
+      </section>}
+    </div>
+    <aside class="self-start rounded-[2rem] bg-white p-6 md:p-8" aria-labelledby="visit-info">
+      <h2 id="visit-info" class="font-display text-3xl">Visitor information</h2>
+      <dl class="mt-5 space-y-4 text-sm">
+        <div><dt class="font-bold">Address</dt><dd>{place.address}, Metro Manila</dd></div>
+        {place.operator && <div><dt class="font-bold">Managed by</dt><dd>{place.operator}</dd></div>}
+        {place.hours && <div><dt class="font-bold">Opening hours</dt><dd>{place.hours}</dd></div>}
+        {place.fee && <div><dt class="font-bold">Admission</dt><dd>{place.fee}</dd></div>}
+      </dl>
+      {(!place.hours || !place.fee) && <p class="copy mt-5 text-sm">Check current visitor hours, entry and booking details with the venue before setting out.</p>}
+      <a class="mt-5 block font-bold underline" href={place.source}>Visitor information source</a>
+      <a class="mt-3 block font-bold underline" href={map}>Read visitor reviews on Google Maps</a>
+    </aside>
+  </div>
+</NearbyLayout>

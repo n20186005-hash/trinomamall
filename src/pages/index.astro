@@ -1,4 +1,5 @@
 ---
+import GuideFooter from "../components/GuideFooter.astro";
 import '../styles/global.css';
 
 const siteUrl = Astro.site;
@@ -523,25 +524,26 @@ const faqLd = {
           <div class="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             <article class="rounded-[2rem] bg-white p-6">
               <div class="text-xs font-black text-canopy-600">01 · SAME DISTRICT</div>
-              <h3 class="mt-5 font-display text-2xl">Ayala Malls Vertis North</h3>
+              <h3 class="mt-5 font-display text-2xl"><a class="hover:underline" href="/nearby/ayala-malls-vertis-north/">Ayala Malls Vertis North</a></h3>
               <p class="copy mt-3 text-sm">A natural extension of a North Triangle shopping-and-dining day.</p>
             </article>
             <article class="rounded-[2rem] bg-white p-6">
               <div class="text-xs font-black text-canopy-600">02 · NORTH EDSA</div>
-              <h3 class="mt-5 font-display text-2xl">SM City North EDSA</h3>
+              <h3 class="mt-5 font-display text-2xl"><a class="hover:underline" href="/nearby/sm-city-north-edsa/">SM City North EDSA</a></h3>
               <p class="copy mt-3 text-sm">Another large retail stop for shoppers who want maximum variety in one district.</p>
             </article>
             <article class="rounded-[2rem] bg-white p-6">
               <div class="text-xs font-black text-canopy-600">03 · GREEN RESET</div>
-              <h3 class="mt-5 font-display text-2xl">Ninoy Aquino Parks & Wildlife Center</h3>
+              <h3 class="mt-5 font-display text-2xl"><a class="hover:underline" href="/nearby/ninoy-aquino-parks-and-wildlife-center/">Ninoy Aquino Parks & Wildlife Center</a></h3>
               <p class="copy mt-3 text-sm">Swap climate-controlled retail for trees, open space and a more outdoorsy pace.</p>
             </article>
             <article class="rounded-[2rem] bg-white p-6">
               <div class="text-xs font-black text-canopy-600">04 · QC LANDMARK</div>
-              <h3 class="mt-5 font-display text-2xl">Quezon Memorial Circle</h3>
+              <h3 class="mt-5 font-display text-2xl"><a class="hover:underline" href="/nearby/quezon-memorial-circle/">Quezon Memorial Circle</a></h3>
               <p class="copy mt-3 text-sm">A landmark-and-park counterpoint if you want to stretch the day beyond North EDSA.</p>
             </article>
           </div>
+          <a class="mt-8 inline-flex rounded-full bg-canopy-900 px-6 py-3.5 font-bold text-white hover:brightness-110" href="/nearby/">Browse all nearby places</a>
         </div>
       </section>
 
@@ -652,15 +654,7 @@ const faqLd = {
       </section>
     </main>
 
-    <footer class="bg-charcoal py-10 text-white">
-      <div class="shell flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
-        <div>
-          <img src="/logo.svg" width="178" height="40" alt="TriNoma Visitor Guide" class="brightness-0 invert" loading="lazy" />
-          <p class="mt-4 max-w-xl text-xs leading-5 text-white/50">Independent visitor guide. Not affiliated with, endorsed by, or operated by Ayala Malls or TriNoma.</p>
-        </div>
-        <a class="text-sm font-bold text-lime hover:underline" href="#top">Back to top ↑</a>
-      </div>
-    </footer>
+    <GuideFooter />
 
     <div class="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6">
       <aside id="plan-panel" class="glass hidden w-[min(92vw,390px)] rounded-[2rem] border border-white/60 p-5" aria-label="Saved itinerary" aria-live="polite">
