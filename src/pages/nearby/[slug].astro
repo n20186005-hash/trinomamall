@@ -1,5 +1,6 @@
 ---
 import NearbyLayout from '../../components/NearbyLayout.astro';
+import { routeName, routePath, stops } from '../../data/maginhawa-route';
 import places from '../../data/nearby.json';
 
 export function getStaticPaths() {
@@ -70,6 +71,11 @@ const visitNote = {
         <a class="mt-3 inline-block font-bold underline" href={directions}>Get directions from TriNoma</a>
       </section>
       {visitNote && <section><h2 class="font-display text-3xl">Before you go</h2><p class="copy mt-3 leading-7">{visitNote}</p></section>}
+      {stops.some(stop => stop.slug === place.slug) && <section>
+        <h2 class="font-display text-3xl">Half-day itinerary</h2>
+        <p class="copy mt-3">Pair this stop with lunch in Teachers Village and a campus walk.</p>
+        <a class="mt-3 inline-block font-bold underline" href={routePath}>{routeName}</a>
+      </section>}
       {related.length > 0 && <section>
         <h2 class="font-display text-3xl">More places in {place.area}</h2>
         <ul class="mt-4 space-y-3">

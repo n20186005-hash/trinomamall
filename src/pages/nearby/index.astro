@@ -1,5 +1,6 @@
 ---
 import NearbyLayout from '../../components/NearbyLayout.astro';
+import { routeName, routePath } from '../../data/maginhawa-route';
 import places from '../../data/nearby.json';
 
 const areas = [...new Set(places.map(place => place.area))];
@@ -25,6 +26,10 @@ const structuredData = {
     </div>
   </section>
   <div class="shell space-y-12 py-14">
+    <section class="rounded-[2rem] bg-white p-6 md:p-8">
+      <h2 class="font-display text-3xl"><a class="hover:underline" href={routePath}>{routeName}</a></h2>
+      <p class="copy mt-3">Lunch in Teachers Village, art at Vargas Museum and a walk around UP Diliman.</p>
+    </section>
     {areas.map(area => (
       <section>
         <h2 class="font-display text-3xl">{area}</h2>

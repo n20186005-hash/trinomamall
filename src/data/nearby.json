@@ -559,5 +559,38 @@
     "fee": "",
     "photo": null,
     "rating": null
+  },
+  {
+    "slug": "maginhawa-food-area",
+    "name": "Maginhawa Food Area",
+    "area": "Teachers Village",
+    "kind": "Food district",
+    "address": "Maginhawa Street and Malingap Street, Diliman, Quezon City",
+    "operator": "",
+    "arrival": "From TriNoma, ask for a ride to the Maginhawa and Malingap junction. Walk between your chosen stops and use designated crossings on busier roads.",
+    "visit": "Start with a sit-down meal on Maginhawa, then walk toward Malingap or Magiting for coffee or dessert. Choose two nearby venues in advance, since restaurant hours and queues vary. The city designates this stretch and adjacent streets as the Maginhawa Art and Food Hub.",
+    "source": "https://quezoncity.gov.ph/place/maginhawa-food-area/",
+    "hours": "Varies by establishment",
+    "fee": "Individual purchases",
+    "photo": {
+      "url": "/images/nearby/maginhawa-food-area.webp",
+      "source": "https://quezoncity.gov.ph/wp-content/uploads/2024/05/M-2.jpg"
+    },
+    "rating": null
+  },
+  {
+    "slug": "up-lagoon",
+    "name": "UP Lagoon",
+    "area": "Diliman",
+    "kind": "Park",
+    "address": "Osmeña Avenue, UP Diliman, Quezon City",
+    "operator": "UP Theater Complex",
+    "arrival": "From TriNoma, request a campus drop-off on Osmeña Avenue. If coming from the Academic Oval on foot, follow the paths toward the lagoon and Beta Theatrum.",
+    "visit": "Take a short walk by the water and stop at the benches to look for birds. The adjacent Beta Theatrum provides an outdoor performance space. Check campus event notices before making the lagoon your last stop.",
+    "source": "https://oica.upd.edu.ph/culture-arts-in-up-diliman/cultural-facilities/multi-purpose-spaces/",
+    "hours": "",
+    "fee": "",
+    "photo": null,
+    "rating": null
   }
 ]

@@ -36,3 +36,4 @@ All four photographs used by the site are local, web-optimized copies of photogr
 - [Welcome Rotonda](https://quezoncity.gov.ph/place/welcome-rotonda-mabuhay-rotunda/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/02/WELCOME_1.jpg).
 - [EDSA People Power Monument](https://quezoncity.gov.ph/place/edsa-people-power-monument/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/02/EDSA-MONUMENT-1.jpg).
 - [EDSA Shrine](https://quezoncity.gov.ph/place/the-shrine-of-mary-queen-of-peace-edsa-shrine/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/03/EDSASHRINE-1.jpg).
+- [Maginhawa Food Area](https://quezoncity.gov.ph/place/maginhawa-food-area/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/05/M-2.jpg).

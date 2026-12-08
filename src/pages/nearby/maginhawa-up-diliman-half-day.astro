@@ -1,0 +1,55 @@
+---
+import NearbyLayout from '../../components/NearbyLayout.astro';
+import places from '../../data/nearby.json';
+import { routeName, stops } from '../../data/maginhawa-route';
+
+const description = 'Plan a half day from TriNoma to Teachers Village and UP Diliman, with lunch on Maginhawa, Vargas Museum and a campus walk.';
+const itinerary = stops.map(stop => {
+  const place = places.find(entry => entry.slug === stop.slug);
+  if (!place) throw new Error(`Missing itinerary stop: ${stop.slug}`);
+  return { ...stop, name: place.name, href: `/nearby/${stop.slug}/` };
+});
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: routeName,
+  itemListElement: itinerary.map((stop, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: stop.name,
+    url: new URL(stop.href, Astro.site).href,
+  })),
+};
+---
+<NearbyLayout title={`${routeName} from TriNoma`} {description} {structuredData}>
+  <section class="bg-canopy-900 py-14 text-white md:py-20">
+    <div class="shell">
+      <a href="/nearby/" class="text-sm font-bold text-lime hover:underline">Nearby places</a>
+      <h1 class="section-title mt-5">{routeName}</h1>
+      <p class="mt-5 max-w-2xl text-lg">Start with lunch in Teachers Village, see Filipino art at Vargas Museum, then walk through UP Diliman. Allow about 3½–4½ hours and extra time for traffic.</p>
+    </div>
+  </section>
+  <div class="shell space-y-10 py-14">
+    <section class="rounded-[2rem] bg-white p-6 md:p-8">
+      <h2 class="font-display text-3xl">Leaving from TriNoma</h2>
+      <p class="copy mt-3 max-w-3xl leading-7">Take a taxi or ride-hail to Maginhawa and Malingap for lunch, then ride to Vargas Museum. Do the campus stops on foot and arrange a return ride from UP Diliman. If the gallery visit is your priority, align the route with the museum schedule and allow for last admission.</p>
+      <a class="mt-4 inline-block font-bold underline" href="https://www.google.com/maps/dir/?api=1&amp;origin=TriNoma+Mall+Quezon+City&amp;destination=Maginhawa+Street+and+Malingap+Street+Quezon+City">Directions to the lunch stop</a>
+    </section>
+    <section>
+      <h2 class="font-display text-3xl">Stops in order</h2>
+      <ol class="mt-5 grid gap-4">
+        {itinerary.map((stop, i) => (
+          <li class="rounded-[2rem] bg-white p-6 md:p-8">
+            <p class="eyebrow">{stop.duration} suggested</p>
+            <h3 class="mt-2 font-display text-2xl"><a class="hover:underline" href={stop.href}>{i + 1}. {stop.name}</a></h3>
+            <p class="copy mt-3 max-w-3xl leading-7">{stop.plan}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <section>
+      <h2 class="font-display text-3xl">Short on time?</h2>
+      <p class="copy mt-3 max-w-3xl leading-7">Keep lunch and Vargas Museum, then choose either the Oblation or a short Oval walk. On a museum closure day, spend the campus portion outdoors and keep the lagoon optional.</p>
+    </section>
+  </div>
+</NearbyLayout>
