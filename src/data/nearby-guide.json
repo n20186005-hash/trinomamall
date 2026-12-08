@@ -7,7 +7,12 @@
       "Read the directory at the central concourse",
       "Finish at your chosen restaurant or cinema and return the same way."
     ],
-    "photoTip": "Frame the layered concourse from the edge of an upper landing where casual photography is permitted."
+    "photoTip": "Frame the layered concourse from the edge of an upper landing where casual photography is permitted.",
+    "tagline": "A dining and cinema stop in North Triangle",
+    "duration": "45–90 minutes, excluding a film",
+    "tip": "Choose a meal or screening as your main stop and leave enough time for the walk back to TriNoma.",
+    "question": "Which mall works better for a second meal stop?",
+    "answer": "Choose Vertis North for a shorter North Triangle outing and pick the restaurant before crossing over."
   },
   "sm-city-north-edsa": {
     "history": "SM North EDSA opened in 1985 and expanded into a collection of buildings with separate entrances and directories.",
@@ -17,7 +22,12 @@
       "Find your destination building on the directory",
       "Use the Sky Garden for an outdoor leg if weather permits."
     ],
-    "photoTip": "Take a wide view along the landscaped Sky Garden without blocking the through route."
+    "photoTip": "Take a wide view along the landscaped Sky Garden without blocking the through route.",
+    "tagline": "A multi-building shopping stop on North EDSA",
+    "duration": "1–2 hours",
+    "tip": "Start with one building and add the Sky Garden after the shops if you still have time.",
+    "question": "Which destination should I enter for pickup?",
+    "answer": "Use the name of your last building, such as Main Mall or The Annex, to agree on a pickup point."
   },
   "ninoy-aquino-parks-and-wildlife-center": {
     "history": "The wildlife center is a public green space in Diliman that also supports wildlife rescue and rehabilitation.",
@@ -27,7 +37,12 @@
       "Follow the lagoon-side paths",
       "Return to the same gate for pickup."
     ],
-    "photoTip": "Photograph the reflections from an established lagoon path without disturbing wildlife."
+    "photoTip": "Photograph the reflections from an established lagoon path without disturbing wildlife.",
+    "tagline": "Lagoon paths and wildlife conservation in Diliman",
+    "duration": "60–90 minutes",
+    "tip": "Walk the lagoon on its own if your group wants an easy outdoor stop without a full afternoon in the park.",
+    "question": "Can I combine this with the Circle?",
+    "answer": "Yes. Treat the wildlife center and the Circle as separate stops and map the public entrance to each."
   },
   "quezon-memorial-circle": {
     "history": "The Circle was first planned as the site of the national capitol. Today the park surrounds the memorial to Manuel L. Quezon.",
@@ -37,7 +52,12 @@
       "Walk toward the shrine along the central approach",
       "Loop past one museum before returning to your underpass."
     ],
-    "photoTip": "Frame the three pylons from the broad central approach."
+    "photoTip": "Frame the three pylons from the broad central approach.",
+    "tagline": "A circular park built around Quezon’s national shrine",
+    "duration": "60–90 minutes for the grounds",
+    "tip": "Choose one indoor attraction before walking the park so its closing time does not catch you halfway around the grounds.",
+    "question": "Which stop should I do first with children?",
+    "answer": "Use a signed underpass, then pick the central monument and one indoor stop. Save the rest of the grounds for a longer outing."
   },
   "quezon-memorial-shrine-museo-ni-manuel-quezon": {
     "history": "The shrine commemorates Manuel L. Quezon, president of the Philippine Commonwealth. Its museum interprets his public life.",
@@ -47,7 +67,12 @@
       "Walk around the base to look up at the figures",
       "Follow signs to the museum entrance."
     ],
-    "photoTip": "Step back along the central park path to fit all three pylons in one frame."
+    "photoTip": "Step back along the central park path to fit all three pylons in one frame.",
+    "tagline": "Three pylons above a museum of the Commonwealth era",
+    "duration": "30–45 minutes",
+    "tip": "Spend the first few minutes outside to see the full monument, then shift your attention to the museum displays.",
+    "question": "Is this the same place as Quezon Heritage House?",
+    "answer": "The shrine museum and the heritage house are separate visits inside the Circle. Use each venue’s own map and opening schedule."
   },
   "presidential-car-museum": {
     "history": "The museum opened in 2018 to display restored vehicles used by Philippine presidents.",
@@ -57,7 +82,12 @@
       "Read the introductory label",
       "Compare two cars from different decades before making a full circuit."
     ],
-    "photoTip": "Use an oblique angle from the marked visitor path if gallery photography is allowed."
+    "photoTip": "Use an oblique angle from the marked visitor path if gallery photography is allowed.",
+    "tagline": "Restored vehicles from Philippine presidential history",
+    "duration": "35–60 minutes",
+    "tip": "Select two cars from different decades and compare who used them and how their designs differ.",
+    "question": "Is the park entrance also the museum entrance?",
+    "answer": "Enter the Circle first, then follow the Presidential Car Museum map to its dedicated building."
   },
   "quezon-heritage-house-manuel-l-quezon": {
     "history": "The house was relocated from Gilmore and reconstructed at the Circle, retaining parts of the original Quezon family home.",
@@ -67,7 +97,12 @@
       "Walk around the publicly accessible exterior",
       "Follow the booked tour through the rooms."
     ],
-    "photoTip": "Photograph the frontage from the approach with enough room to show the roofline."
+    "photoTip": "Photograph the frontage from the approach with enough room to show the roofline.",
+    "tagline": "A relocated family home with period interiors",
+    "duration": "30–60 minutes, plus booking time",
+    "tip": "Arrange the house visit first, then fit the park walk around your appointment.",
+    "question": "Can I include the house on a walk around the Circle?",
+    "answer": "Use the house as a scheduled stop and allow walking time from the underpass. The park walk can go before or after your appointment."
   },
   "bahay-modernismo": {
     "history": "Bahay Modernismo interprets Philippine mid-century modern design through a house-scale setting.",
@@ -77,7 +112,12 @@
       "Look at the front elevation before entry",
       "Walk through the exhibition in the indicated order."
     ],
-    "photoTip": "Use a three-quarter exterior view to show the roof and main frontage together."
+    "photoTip": "Use a three-quarter exterior view to show the roof and main frontage together.",
+    "tagline": "A house-scale introduction to Philippine modernism",
+    "duration": "30–45 minutes",
+    "tip": "Look at the house exterior before entering so the exhibition has a physical setting.",
+    "question": "How does this differ from Quezon Heritage House?",
+    "answer": "Bahay Modernismo focuses on mid-century design. Quezon Heritage House focuses on the Quezon family home and its contents."
   },
   "bantayog-ng-mga-bayani": {
     "history": "Bantayog commemorates people who resisted dictatorship and defended democratic freedoms in the Philippines.",
@@ -87,7 +127,12 @@
       "Read a section of the wall",
       "Continue to the monument and check separately for museum access."
     ],
-    "photoTip": "Use an oblique view of the wall to show its length without obstructing people reading names."
+    "photoTip": "Use an oblique view of the wall to show its length without obstructing people reading names.",
+    "tagline": "A memorial to people who defended democratic freedoms",
+    "duration": "25–45 minutes outdoors",
+    "tip": "Give the wall enough time to read individual names before continuing to the sculpture.",
+    "question": "Can I add a museum visit?",
+    "answer": "Plan the wall and monument as the core stop and use the foundation contact for separate indoor access."
   },
   "university-of-the-philippines-academic-oval": {
     "history": "The Oval links the established teaching and administrative core of UP Diliman.",
@@ -97,7 +142,12 @@
       "Follow the public pedestrian lanes along one side",
       "Continue to a museum or return on the opposite side if time allows."
     ],
-    "photoTip": "Use the curve of the road and overhead trees from a pedestrian lane."
+    "photoTip": "Use the curve of the road and overhead trees from a pedestrian lane.",
+    "tagline": "A tree-lined walking circuit through UP Diliman",
+    "duration": "30–60 minutes",
+    "tip": "Pick a starting point near a landmark and choose one side of the Oval if you are saving time for an exhibition.",
+    "question": "Can I skip the full loop?",
+    "answer": "Yes. Walk a short section from Quezon Hall and continue to the museum or lagoon on the same outing."
   },
   "up-vargas-museum": {
     "history": "The university museum preserves the collection assembled by Jorge B. Vargas and hosts changing exhibitions.",
@@ -107,7 +157,12 @@
       "Check the floor plan and current exhibitions",
       "Save time for one temporary gallery before returning to the Oval."
     ],
-    "photoTip": "Photograph the museum frontage from the approach and ask about rules inside."
+    "photoTip": "Photograph the museum frontage from the approach and ask about rules inside.",
+    "tagline": "Philippine art and changing exhibitions on Roxas Avenue",
+    "duration": "45–75 minutes",
+    "tip": "Start with the exhibition that brought you to campus, then use whatever time remains for the permanent collection.",
+    "question": "What should I do on a museum closure day?",
+    "answer": "Use the Oblation and Academic Oval as your campus stops and move the museum to a Tuesday–Saturday visit."
   },
   "the-oblation": {
     "history": "The Oblation is a work by Guillermo Tolentino and became an emblem of the University of the Philippines.",
@@ -117,7 +172,12 @@
       "View the statue on axis with Quezon Hall",
       "Move to one side to see the silhouette against the sky."
     ],
-    "photoTip": "Compose from the public forecourt with Quezon Hall behind the sculpture."
+    "photoTip": "Compose from the public forecourt with Quezon Hall behind the sculpture.",
+    "tagline": "UP’s emblem at the approach to Quezon Hall",
+    "duration": "10–20 minutes",
+    "tip": "Use this short stop to orient yourself before walking the Oval or moving toward the lagoon.",
+    "question": "Where should I ask a driver to drop me?",
+    "answer": "Use Quezon Hall or the Oblation Plaza on University Avenue as the destination rather than a campus-wide pin."
   },
   "la-mesa-eco-park": {
     "history": "The ecopark occupies part of the La Mesa watershed landscape in northern Quezon City.",
@@ -127,7 +187,12 @@
       "Choose a signed trail that fits the time available",
       "Turn back with enough time to reach the same gate."
     ],
-    "photoTip": "Look for a bend in a visitor path where trees frame the route."
+    "photoTip": "Look for a bend in a visitor path where trees frame the route.",
+    "tagline": "Forest paths at the edge of the La Mesa watershed",
+    "duration": "90–150 minutes",
+    "tip": "Make the ecopark the main outdoor stop of the day and save time for the walk back to the public gate.",
+    "question": "Should I use the reservoir as my map destination?",
+    "answer": "Use the public ecopark entrance in Greater Lagro. The reservoir and restricted watershed tracks are separate from visitor access."
   },
   "melchora-tandang-sora-aquino-national-shrine": {
     "history": "Melchora Aquino, known as Tandang Sora, is remembered for aiding the Katipunan during the Philippine Revolution.",
@@ -137,7 +202,12 @@
       "Read the memorial inscriptions",
       "Walk separately to the women’s museum if open."
     ],
-    "photoTip": "Frame the memorial from the public approach with the surrounding grounds in view."
+    "photoTip": "Frame the memorial from the public approach with the surrounding grounds in view.",
+    "tagline": "A Banlat Road memorial to Melchora Aquino",
+    "duration": "20–35 minutes",
+    "tip": "Read the shrine inscriptions first and budget separate indoor time for the women’s museum.",
+    "question": "Do the shrine and women’s museum share a visit?",
+    "answer": "They share the Banlat Road grounds. Give each its own time and use the museum’s admission information for the indoor stop."
   },
   "tandang-sora-womens-museum": {
     "history": "The museum takes Tandang Sora’s work as a starting point for stories about women in Philippine public life.",
@@ -147,7 +217,12 @@
       "Visit the exhibition in sequence",
       "Finish outside near the commemorative planting."
     ],
-    "photoTip": "Use an exterior angle that shows the building’s two levels and roofline."
+    "photoTip": "Use an exterior angle that shows the building’s two levels and roofline.",
+    "tagline": "Women’s leadership and revolution in a bahay na bato-inspired museum",
+    "duration": "40–60 minutes",
+    "tip": "Follow the exhibits in order, then return outdoors to see how the building and memorial grounds fit together.",
+    "question": "What should eligible visitors bring for free entry?",
+    "answer": "Bring valid identification for the admission categories listed by the museum."
   },
   "ang-sigaw-ng-pugad-lawin": {
     "history": "The marker records the local commemoration of the 1896 revolutionary gathering associated with the Cry of Pugad Lawin.",
@@ -157,7 +232,12 @@
       "Find the marker within the memorial grounds",
       "Read the plaque before returning to the street."
     ],
-    "photoTip": "Photograph the marker square-on before taking a wider view of its setting."
+    "photoTip": "Photograph the marker square-on before taking a wider view of its setting.",
+    "tagline": "A Project 8 marker about the 1896 revolutionary gathering",
+    "duration": "15–25 minutes",
+    "tip": "Make the inscription the focus of this short visit and pair it with a second northern Quezon City stop.",
+    "question": "What should I put into the ride-hailing app?",
+    "answer": "Use the memorial on Seminary Road in Barangay Bahay Toro rather than a general search for Pugad Lawin."
   },
   "diocesan-shrine-of-our-lady-of-mercy": {
     "history": "The shrine is a parish landmark in Novaliches dedicated to Our Lady of Mercy.",
@@ -167,7 +247,12 @@
       "Approach the publicly accessible entrance",
       "Visit the sanctuary only when parish activities permit."
     ],
-    "photoTip": "Use the public approach for a full façade view outside service times."
+    "photoTip": "Use the public approach for a full façade view outside service times.",
+    "tagline": "A Novaliches parish shrine on Quirino Highway",
+    "duration": "15–30 minutes outside services",
+    "tip": "Visit between services for a quieter look at the church, or use the parish schedule if you plan to attend Mass.",
+    "question": "How should I cross the highway?",
+    "answer": "Ask for a drop-off on the church side or use a designated crossing before approaching the entrance."
   },
   "basilica-minore-de-santuario-de-san-pedro-bautista": {
     "history": "The basilica preserves a Franciscan presence in San Francisco del Monte and bears the name of San Pedro Bautista.",
@@ -177,7 +262,12 @@
       "Stop at the façade",
       "Enter quietly if the church is open between services."
     ],
-    "photoTip": "Frame the whole frontage from the church approach without standing in traffic."
+    "photoTip": "Frame the whole frontage from the church approach without standing in traffic.",
+    "tagline": "A Franciscan basilica in San Francisco del Monte",
+    "duration": "20–35 minutes outside services",
+    "tip": "View the architectural frontage before moving inside so you can keep the exterior visit even if a service is underway.",
+    "question": "How do I find the correct church entrance?",
+    "answer": "Set your destination to San Pedro Bautista Basilica on San Pedro Bautista Street."
   },
   "sto-domingo-church": {
     "history": "The Quezon City church carries on the Dominican devotion to Our Lady of La Naval de Manila.",
@@ -187,7 +277,12 @@
       "Pause at the frontage",
       "Continue to the interior when worship allows."
     ],
-    "photoTip": "Step back within the public approach to photograph the frontage."
+    "photoTip": "Step back within the public approach to photograph the frontage.",
+    "tagline": "The Dominican church of Our Lady of La Naval de Manila",
+    "duration": "20–40 minutes outside services",
+    "tip": "Allow a separate pause at the entrance and sanctuary so you can appreciate the change in scale.",
+    "question": "What if I arrive during Mass?",
+    "answer": "Keep the frontage as your sightseeing stop and save a closer view of the interior for after the service."
   },
   "national-shrine-of-our-lady-of-lourdes": {
     "history": "The Lourdes shrine serves as a Capuchin parish and devotional destination in Santa Mesa Heights.",
@@ -197,7 +292,12 @@
       "Take in the church front",
       "Follow the public route to the devotional areas if open."
     ],
-    "photoTip": "Use a view from the church approach to keep the whole frontage in frame."
+    "photoTip": "Use a view from the church approach to keep the whole frontage in frame.",
+    "tagline": "A Capuchin shrine in Santa Mesa Heights",
+    "duration": "15–30 minutes outside services",
+    "tip": "Keep this stop short when pairing it with Santo Domingo, and visit the devotional spaces at a quiet pace.",
+    "question": "Which street should I put in the map?",
+    "answer": "Use Kanlaon Street for the final approach and follow the shrine’s public entrance."
   },
   "national-shrine-of-our-lady-of-mount-carmel-parish": {
     "history": "The New Manila shrine is associated with the Discalced Carmelites and devotion to Our Lady of Mount Carmel.",
@@ -207,7 +307,12 @@
       "View the frontage",
       "Visit the sanctuary between services if access permits."
     ],
-    "photoTip": "Keep to public space and use the entrance axis for the exterior photograph."
+    "photoTip": "Keep to public space and use the entrance axis for the exterior photograph.",
+    "tagline": "A Carmelite shrine on Broadway Avenue in New Manila",
+    "duration": "20–35 minutes outside services",
+    "tip": "Build the stop around the parish schedule, especially if you want to see the interior.",
+    "question": "Which rail transfer works from TriNoma?",
+    "answer": "Take MRT-3 to Cubao, transfer to LRT-2 and get off at Gilmore, then continue to Broadway Avenue."
   },
   "mira-nila-heritage-house-and-library": {
     "history": "The Benitez family’s prewar home survives as a heritage house in Cubao.",
@@ -217,7 +322,12 @@
       "Start with the exterior and garden",
       "Follow the guide through the rooms and library areas included in the visit."
     ],
-    "photoTip": "Take an angled façade shot from the garden where the tour permits photography."
+    "photoTip": "Take an angled façade shot from the garden where the tour permits photography.",
+    "tagline": "The Benitez family’s prewar house and garden",
+    "duration": "60–90 minutes for a tour",
+    "tip": "Keep your booked time clear of a Cubao event arrival so you can reach Mariposa Street without rushing.",
+    "question": "Can I pair the house with a Cubao gallery?",
+    "answer": "Book the house first, then head to Gateway Gallery as a separate stop across the district."
   },
   "gateway-gallery": {
     "history": "Gateway Gallery brings art and historical interpretation into the commercial center of Cubao.",
@@ -227,7 +337,12 @@
       "Go to the fifth floor",
       "Read the introduction then move through the current exhibition."
     ],
-    "photoTip": "Photograph the gallery entrance sign and ask before photographing works."
+    "photoTip": "Photograph the gallery entrance sign and ask before photographing works.",
+    "tagline": "A Cubao gallery above the mall concourse",
+    "duration": "35–60 minutes",
+    "tip": "Use the current exhibition as the focus rather than trying to see every Cubao attraction in one visit.",
+    "question": "Which lift gets me to the gallery?",
+    "answer": "Follow signs to Gateway Tower and go to the fifth floor. The gallery has its own entrance inside the tower."
   },
   "ateneo-art-gallery": {
     "history": "Ateneo Art Gallery grew from a university collection of Philippine modern art and now exhibits at Areté.",
@@ -237,7 +352,12 @@
       "Go to the arts wing",
       "Choose one exhibition first, then use remaining time for the other floors."
     ],
-    "photoTip": "Frame the arts wing entrance from the public approach and check gallery rules inside."
+    "photoTip": "Frame the arts wing entrance from the public approach and check gallery rules inside.",
+    "tagline": "Philippine modern art and rotating exhibitions at Areté",
+    "duration": "60–90 minutes",
+    "tip": "Pick one temporary show before arriving and reserve time to browse the other floors afterward.",
+    "question": "Which entrance should I ask for?",
+    "answer": "Name Areté and the Ateneo Art Gallery when requesting campus access on Katipunan Avenue."
   },
   "real-monasterio-de-la-purisima-conception-de-nuestra-madre-santa-clara-de-manila-and-church-of-our-lady-of-the-immaculate-conception": {
     "history": "The Santa Clara monastery continues a Poor Clare tradition in Manila and Quezon City. Visitors come to its public church and devotional areas.",
@@ -247,7 +367,12 @@
       "Visit the church and public devotional areas",
       "Return through the same access point."
     ],
-    "photoTip": "Use the exterior church approach and keep private convent areas out of the frame."
+    "photoTip": "Use the exterior church approach and keep private convent areas out of the frame.",
+    "tagline": "A Poor Clare monastery and public church beside Katipunan Avenue",
+    "duration": "15–30 minutes outside services",
+    "tip": "Keep the visit focused on the publicly accessible church and devotional spaces.",
+    "question": "Can I tour the convent grounds?",
+    "answer": "Use the signed public church route and keep residential or enclosed convent spaces private."
   },
   "welcome-rotonda-mabuhay-rotunda": {
     "history": "Welcome Rotonda marks the city boundary on the approach between España Boulevard and Quezon Avenue.",
@@ -257,7 +382,12 @@
       "View the monument from there",
       "Continue by local transport without crossing into the roundabout."
     ],
-    "photoTip": "Use a longer lens from the perimeter sidewalk to isolate the monument."
+    "photoTip": "Use a longer lens from the perimeter sidewalk to isolate the monument.",
+    "tagline": "A marble monument at the Quezon City–Manila boundary",
+    "duration": "10–15 minutes",
+    "tip": "Make this a short streetside sightseeing stop and choose a sidewalk before your driver drops you off.",
+    "question": "Do I need to cross into the roundabout?",
+    "answer": "View the monument from the perimeter sidewalk. Bring a longer lens for details."
   },
   "edsa-people-power-monument": {
     "history": "The monument commemorates the 1986 People Power Revolution.",
@@ -267,7 +397,12 @@
       "Use the public pedestrian approach",
       "Read the monument as a whole before moving on to the separate EDSA Shrine."
     ],
-    "photoTip": "Frame the whole group from a public vantage point before taking details."
+    "photoTip": "Frame the whole group from a public vantage point before taking details.",
+    "tagline": "A monument to the 1986 People Power Revolution",
+    "duration": "15–25 minutes",
+    "tip": "See the full group of figures first, then look closely at two or three gestures before leaving.",
+    "question": "Is the People Power Monument the same stop as the EDSA Shrine?",
+    "answer": "Use separate map destinations. The monument is by White Plains Avenue and the shrine is at Ortigas Avenue."
   },
   "the-shrine-of-mary-queen-of-peace-edsa-shrine": {
     "history": "The shrine commemorates the events of the 1986 People Power Revolution through a place of worship at EDSA and Ortigas.",
@@ -277,7 +412,12 @@
       "Stop at the exterior",
       "Enter the worship area if services and access permit."
     ],
-    "photoTip": "Photograph from the shrine approach and keep out of the EDSA carriageway."
+    "photoTip": "Photograph from the shrine approach and keep out of the EDSA carriageway.",
+    "tagline": "A working shrine at the EDSA–Ortigas junction",
+    "duration": "20–35 minutes outside services",
+    "tip": "Treat the public approach and worship space as separate portions of the visit and leave time for pedestrian access.",
+    "question": "Can I reach it from MRT-3?",
+    "answer": "Use Ortigas station and follow the designated pedestrian route toward the EDSA–Ortigas junction."
   },
   "smart-araneta-coliseum": {
     "history": "The Cubao arena opened in 1960 and became a major venue for sports, concerts and other large events.",
@@ -287,7 +427,12 @@
       "Find the correct section before the event starts",
       "Choose a signed exit toward the station afterward."
     ],
-    "photoTip": "Photograph the entrance signage before queues form and follow event rules inside."
+    "photoTip": "Photograph the entrance signage before queues form and follow event rules inside.",
+    "tagline": "Cubao’s large arena for sports and concerts",
+    "duration": "Allow arrival time in addition to the event",
+    "tip": "Use the gate on your ticket as your meeting point and eat before the show if you want to avoid exit queues.",
+    "question": "Should I go to Gateway Mall or directly to the arena?",
+    "answer": "Use the arena gate on your ticket. Gateway is useful as a nearby landmark or a meeting point before heading to the entrance."
   },
   "new-frontier-theater": {
     "history": "The New Frontier Theater is a performance venue in Cubao’s entertainment district with a restored theater identity.",
@@ -297,7 +442,12 @@
       "Follow the ticket entry signs",
       "Leave time for the walk back through Araneta City after the show."
     ],
-    "photoTip": "Photograph the marquee from the pavement before showtime without obstructing entry."
+    "photoTip": "Photograph the marquee from the pavement before showtime without obstructing entry.",
+    "tagline": "A restored Cubao theater with a street-facing marquee",
+    "duration": "Allow arrival time in addition to the show",
+    "tip": "Photograph the marquee before joining the entry line and keep the booking details handy for the door staff.",
+    "question": "How do I avoid arriving at the wrong venue?",
+    "answer": "Use New Frontier Theater on your ticket and map. Smart Araneta Coliseum is a separate venue in the same district."
   },
   "farmers-market": {
     "history": "Farmers Market is a wet-market and produce destination within Cubao’s larger commercial district.",
@@ -307,7 +457,12 @@
       "Walk one produce aisle before continuing to seafood",
       "Exit toward the station or a nearby dining stop."
     ],
-    "photoTip": "Frame the market entrance from the public corner and ask vendors before close-up photos."
+    "photoTip": "Frame the market entrance from the public corner and ask vendors before close-up photos.",
+    "tagline": "Fresh produce and seafood in a working Cubao market",
+    "duration": "30–60 minutes",
+    "tip": "Walk a produce aisle before the seafood section and leave market purchases until you have compared a few stalls.",
+    "question": "Can I make this a stop before a concert?",
+    "answer": "Yes. Keep the visit short and leave time to walk to the venue gate. Carry small purchases separately from your event bag."
   },
   "maginhawa-food-area": {
     "history": "Maginhawa developed from a residential street into a food destination. Quezon City designated the street and neighboring roads as a tourism district.",
@@ -317,7 +472,12 @@
       "Walk to one preselected lunch stop",
       "Use a nearby café or dessert shop to finish the circuit."
     ],
-    "photoTip": "Photograph storefronts from the sidewalk near the junction and keep doorways clear."
+    "photoTip": "Photograph storefronts from the sidewalk near the junction and keep doorways clear.",
+    "tagline": "Lunch and cafés in Quezon City’s Teachers Village",
+    "duration": "60–90 minutes",
+    "tip": "Pick one meal stop and one nearby dessert place around Maginhawa and Malingap. Keep spare time for a lunch queue.",
+    "question": "What is the simplest route if I only have an hour?",
+    "answer": "Stay around the Maginhawa and Malingap junction and choose one place for lunch and dessert."
   },
   "up-lagoon": {
     "history": "UP’s cultural facilities office identifies the lagoon as the campus’s only body of water. Beta Epsilon donated the adjacent outdoor stage in 1983.",
@@ -327,6 +487,11 @@
       "Follow established paths beside the water",
       "Finish near the stage area when it is open to pedestrians."
     ],
-    "photoTip": "Use a paved path where the water reflects the canopy and keep off the wet bank."
+    "photoTip": "Use a paved path where the water reflects the canopy and keep off the wet bank.",
+    "tagline": "Water, trees and an outdoor stage at UP Diliman",
+    "duration": "15–30 minutes",
+    "tip": "Use the lagoon as a quiet last stop after the Oval and return to Osmeña Avenue for pickup.",
+    "question": "What can I do if an event occupies the stage area?",
+    "answer": "Keep the lagoon stop to the open public paths or finish the outing at the Academic Oval."
   }
 }
