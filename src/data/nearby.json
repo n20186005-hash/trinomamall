@@ -11,7 +11,12 @@
     "source": "https://www.ayalamalls.com/main/malls/ayala-vertis-north",
     "hours": "",
     "fee": "",
-    "photo": null,
+    "photo": {
+      "url": "/images/nearby/ayala-malls-vertis-north.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vertis_North_District_8Feb2025.jpg",
+      "credit": "Wikimedia Commons",
+      "caption": "Ayala Malls Vertis North in the North Triangle skyline"
+    },
     "rating": null
   },
   {
@@ -26,7 +31,11 @@
     "source": "https://www.smsupermalls.com/mall-directory/sm-city-north-edsa",
     "hours": "",
     "fee": "",
-    "photo": null,
+    "photo": {
+      "url": "/images/nearby/sm-city-north-edsa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SM_City_North_EDSA%2C_Q.C.%2C_Sep_2026.jpg",
+      "credit": "Wikimedia Commons"
+    },
     "rating": null
   },
   {
@@ -209,7 +218,7 @@
     "area": "Diliman",
     "kind": "Monument",
     "address": "Quezon Hall, UP Diliman",
-    "operator": "University of the Philippines Diliman",
+    "operator": "UP Theater Complex",
     "arrival": "Enter from University Avenue and walk toward Quezon Hall.",
     "visit": "View the sculpture from the University Avenue axis with Quezon Hall behind it. Continue around the Oval after taking in the forecourt.",
     "source": "https://quezoncity.gov.ph/place/the-oblation/",
@@ -467,7 +476,7 @@
     "area": "Quezon City–Manila boundary",
     "kind": "Monument",
     "address": "Quezon Avenue and España Boulevard",
-    "operator": "",
+    "operator": "Quezon City Parks Development and Administration Department",
     "arrival": "Approach on a local trip along Quezon Avenue and view the monument from a public sidewalk.",
     "visit": "This boundary landmark works as a short sightseeing stop on the way between Quezon City and Manila. Keep to the perimeter sidewalks.",
     "source": "https://quezoncity.gov.ph/place/welcome-rotonda-mabuhay-rotunda/",
@@ -527,7 +536,11 @@
     "source": "https://quezoncity.gov.ph/qc-stops-for-your-next-trip/",
     "hours": "",
     "fee": "",
-    "photo": null,
+    "photo": {
+      "url": "/images/nearby/smart-araneta-coliseum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Smart_Araneta_Coliseum_Entrance%2C_Cubao%2C_Q.C.%2C_Sep_2026.jpg",
+      "credit": "Wikimedia Commons"
+    },
     "rating": null
   },
   {
@@ -535,14 +548,19 @@
     "name": "New Frontier Theater",
     "area": "Cubao",
     "kind": "Theater",
-    "address": "General Malvar Avenue, Araneta City",
+    "address": "General Aguinaldo Avenue, Araneta City",
     "operator": "Araneta City",
-    "arrival": "Ride MRT-3 to Araneta Center–Cubao and continue through the complex to General Malvar Avenue.",
+    "arrival": "Ride MRT-3 to Araneta Center–Cubao and follow signs through the complex to the theater entrance on General Aguinaldo Avenue.",
     "visit": "Arrive with time to find your entrance and seat. Check the specific show schedule before committing to dinner plans.",
     "source": "https://quezoncity.gov.ph/qc-stops-for-your-next-trip/",
     "hours": "",
     "fee": "",
-    "photo": null,
+    "photo": {
+      "url": "/images/nearby/new-frontier-theater.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:03176jfKia_Theatre_Quezon_Cityfvf_02.jpg",
+      "credit": "Wikimedia Commons",
+      "caption": "The theater frontage during its Kia Theatre years"
+    },
     "rating": null
   },
   {
@@ -557,7 +575,11 @@
     "source": "https://quezoncity.gov.ph/qc-stops-for-your-next-trip/",
     "hours": "",
     "fee": "",
-    "photo": null,
+    "photo": {
+      "url": "/images/nearby/farmers-market.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Farmers_Market_2023.jpg",
+      "credit": "Wikimedia Commons"
+    },
     "rating": null
   },
   {
@@ -590,7 +612,11 @@
     "source": "https://oica.upd.edu.ph/culture-arts-in-up-diliman/cultural-facilities/multi-purpose-spaces/",
     "hours": "",
     "fee": "",
-    "photo": null,
+    "photo": {
+      "url": "/images/nearby/up-lagoon.webp",
+      "source": "https://up.edu.ph/up-on-sustainable-cities-and-communities/",
+      "credit": "Jun Madrid / University of the Philippines"
+    },
     "rating": null
   }
 ]

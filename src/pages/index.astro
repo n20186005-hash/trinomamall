@@ -1,4 +1,5 @@
 ---
+import { routePath } from '../data/maginhawa-route';
 import GuideFooter from "../components/GuideFooter.astro";
 import '../styles/global.css';
 
@@ -543,7 +544,10 @@ const faqLd = {
               <p class="copy mt-3 text-sm">A landmark-and-park counterpoint if you want to stretch the day beyond North EDSA.</p>
             </article>
           </div>
-          <a class="mt-8 inline-flex rounded-full bg-canopy-900 px-6 py-3.5 font-bold text-white hover:brightness-110" href="/nearby/">Browse all nearby places</a>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a class="inline-flex rounded-full bg-canopy-900 px-6 py-3.5 font-bold text-white hover:brightness-110" href="/nearby/">Browse all nearby places</a>
+            <a class="font-bold underline" href={routePath}>Maginhawa and UP Diliman half-day route</a>
+          </div>
         </div>
       </section>
 

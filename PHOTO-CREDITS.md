@@ -37,3 +37,9 @@ All four photographs used by the site are local, web-optimized copies of photogr
 - [EDSA People Power Monument](https://quezoncity.gov.ph/place/edsa-people-power-monument/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/02/EDSA-MONUMENT-1.jpg).
 - [EDSA Shrine](https://quezoncity.gov.ph/place/the-shrine-of-mary-queen-of-peace-edsa-shrine/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/03/EDSASHRINE-1.jpg).
 - [Maginhawa Food Area](https://quezoncity.gov.ph/place/maginhawa-food-area/) — [Quezon City Government image](https://quezoncity.gov.ph/wp-content/uploads/2024/05/M-2.jpg).
+- [Ayala Malls Vertis North](https://commons.wikimedia.org/wiki/File:Vertis_North_District_8Feb2025.jpg) — Wikimedia Commons photo and file credits.
+- [SM City North EDSA](https://commons.wikimedia.org/wiki/File:SM_City_North_EDSA%2C_Q.C.%2C_Sep_2026.jpg) — Wikimedia Commons photo and file credits.
+- [Smart Araneta Coliseum](https://commons.wikimedia.org/wiki/File:Smart_Araneta_Coliseum_Entrance%2C_Cubao%2C_Q.C.%2C_Sep_2026.jpg) — Wikimedia Commons photo and file credits.
+- [New Frontier Theater](https://commons.wikimedia.org/wiki/File:03176jfKia_Theatre_Quezon_Cityfvf_02.jpg) — Wikimedia Commons photo and file credits.
+- [Farmers Market Cubao](https://commons.wikimedia.org/wiki/File:Farmers_Market_2023.jpg) — Wikimedia Commons photo and file credits.
+- [UP Lagoon](https://up.edu.ph/up-on-sustainable-cities-and-communities/) — Jun Madrid / University of the Philippines.

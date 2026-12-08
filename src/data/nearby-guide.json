@@ -1,0 +1,332 @@
+{
+  "ayala-malls-vertis-north": {
+    "history": "Ayala’s Vertis North development placed another shopping and dining destination along North Avenue in Quezon City’s North Triangle.",
+    "features": "Notice how the main concourse brings several retail floors into view from one point.",
+    "route": [
+      "Start at the North Avenue entrance",
+      "Read the directory at the central concourse",
+      "Finish at your chosen restaurant or cinema and return the same way."
+    ],
+    "photoTip": "Frame the layered concourse from the edge of an upper landing where casual photography is permitted."
+  },
+  "sm-city-north-edsa": {
+    "history": "SM North EDSA opened in 1985 and expanded into a collection of buildings with separate entrances and directories.",
+    "features": "Compare the enclosed Main Mall with the elevated outdoor Sky Garden and the different frontage of The Annex.",
+    "route": [
+      "Use the North Avenue pedestrian approach",
+      "Find your destination building on the directory",
+      "Use the Sky Garden for an outdoor leg if weather permits."
+    ],
+    "photoTip": "Take a wide view along the landscaped Sky Garden without blocking the through route."
+  },
+  "ninoy-aquino-parks-and-wildlife-center": {
+    "history": "The wildlife center is a public green space in Diliman that also supports wildlife rescue and rehabilitation.",
+    "features": "The lagoon and tree canopy give the grounds their shape. Visitor paths and wildlife care areas serve different purposes.",
+    "route": [
+      "Enter at the public gate",
+      "Follow the lagoon-side paths",
+      "Return to the same gate for pickup."
+    ],
+    "photoTip": "Photograph the reflections from an established lagoon path without disturbing wildlife."
+  },
+  "quezon-memorial-circle": {
+    "history": "The Circle was first planned as the site of the national capitol. Today the park surrounds the memorial to Manuel L. Quezon.",
+    "features": "Notice the contrast between the circular grounds and the three upright pylons at the center.",
+    "route": [
+      "Enter by a signed underpass",
+      "Walk toward the shrine along the central approach",
+      "Loop past one museum before returning to your underpass."
+    ],
+    "photoTip": "Frame the three pylons from the broad central approach."
+  },
+  "quezon-memorial-shrine-museo-ni-manuel-quezon": {
+    "history": "The shrine commemorates Manuel L. Quezon, president of the Philippine Commonwealth. Its museum interprets his public life.",
+    "features": "Three pylons rise to figures representing Luzon, Visayas and Mindanao. The museum occupies the base.",
+    "route": [
+      "Approach the monument from inside the Circle",
+      "Walk around the base to look up at the figures",
+      "Follow signs to the museum entrance."
+    ],
+    "photoTip": "Step back along the central park path to fit all three pylons in one frame."
+  },
+  "presidential-car-museum": {
+    "history": "The museum opened in 2018 to display restored vehicles used by Philippine presidents.",
+    "features": "Look for changes in body shape, window size and interior fittings across different presidencies.",
+    "route": [
+      "Find the dedicated museum building in the Circle",
+      "Read the introductory label",
+      "Compare two cars from different decades before making a full circuit."
+    ],
+    "photoTip": "Use an oblique angle from the marked visitor path if gallery photography is allowed."
+  },
+  "quezon-heritage-house-manuel-l-quezon": {
+    "history": "The house was relocated from Gilmore and reconstructed at the Circle, retaining parts of the original Quezon family home.",
+    "features": "Its scale, furnished rooms and domestic layout offer a closer view of family life than the nearby monumental shrine.",
+    "route": [
+      "Reach the house using its own pin",
+      "Walk around the publicly accessible exterior",
+      "Follow the booked tour through the rooms."
+    ],
+    "photoTip": "Photograph the frontage from the approach with enough room to show the roofline."
+  },
+  "bahay-modernismo": {
+    "history": "Bahay Modernismo interprets Philippine mid-century modern design through a house-scale setting.",
+    "features": "Compare the roofline, windows and transitions between interior and exterior before reading the exhibits.",
+    "route": [
+      "Find the house inside the Circle",
+      "Look at the front elevation before entry",
+      "Walk through the exhibition in the indicated order."
+    ],
+    "photoTip": "Use a three-quarter exterior view to show the roof and main frontage together."
+  },
+  "bantayog-ng-mga-bayani": {
+    "history": "Bantayog commemorates people who resisted dictatorship and defended democratic freedoms in the Philippines.",
+    "features": "The Wall of Remembrance records individual names while the monument gives the grounds a focal point.",
+    "route": [
+      "Enter the memorial compound",
+      "Read a section of the wall",
+      "Continue to the monument and check separately for museum access."
+    ],
+    "photoTip": "Use an oblique view of the wall to show its length without obstructing people reading names."
+  },
+  "university-of-the-philippines-academic-oval": {
+    "history": "The Oval links the established teaching and administrative core of UP Diliman.",
+    "features": "Its long tree-lined sections frame views of academic buildings and open lawns rather than a single centerpiece.",
+    "route": [
+      "Start near Quezon Hall",
+      "Follow the public pedestrian lanes along one side",
+      "Continue to a museum or return on the opposite side if time allows."
+    ],
+    "photoTip": "Use the curve of the road and overhead trees from a pedestrian lane."
+  },
+  "up-vargas-museum": {
+    "history": "The university museum preserves the collection assembled by Jorge B. Vargas and hosts changing exhibitions.",
+    "features": "Its purpose-built galleries let you compare works in the long-term collection with temporary exhibitions.",
+    "route": [
+      "Enter from Roxas Avenue",
+      "Check the floor plan and current exhibitions",
+      "Save time for one temporary gallery before returning to the Oval."
+    ],
+    "photoTip": "Photograph the museum frontage from the approach and ask about rules inside."
+  },
+  "the-oblation": {
+    "history": "The Oblation is a work by Guillermo Tolentino and became an emblem of the University of the Philippines.",
+    "features": "The extended arms, raised face and open forecourt make the silhouette legible at a distance.",
+    "route": [
+      "Approach along University Avenue",
+      "View the statue on axis with Quezon Hall",
+      "Move to one side to see the silhouette against the sky."
+    ],
+    "photoTip": "Compose from the public forecourt with Quezon Hall behind the sculpture."
+  },
+  "la-mesa-eco-park": {
+    "history": "The ecopark occupies part of the La Mesa watershed landscape in northern Quezon City.",
+    "features": "Look at the distinction between public forested paths and restricted water-supply areas.",
+    "route": [
+      "Use the ecopark visitor entrance",
+      "Choose a signed trail that fits the time available",
+      "Turn back with enough time to reach the same gate."
+    ],
+    "photoTip": "Look for a bend in a visitor path where trees frame the route."
+  },
+  "melchora-tandang-sora-aquino-national-shrine": {
+    "history": "Melchora Aquino, known as Tandang Sora, is remembered for aiding the Katipunan during the Philippine Revolution.",
+    "features": "The main memorial and its approach organize the grounds around her story.",
+    "route": [
+      "Enter from Banlat Road",
+      "Read the memorial inscriptions",
+      "Walk separately to the women’s museum if open."
+    ],
+    "photoTip": "Frame the memorial from the public approach with the surrounding grounds in view."
+  },
+  "tandang-sora-womens-museum": {
+    "history": "The museum takes Tandang Sora’s work as a starting point for stories about women in Philippine public life.",
+    "features": "Its bahay na bato-inspired form provides a historical setting for exhibitions on revolution, leadership and peacebuilding.",
+    "route": [
+      "Enter through the shrine grounds",
+      "Visit the exhibition in sequence",
+      "Finish outside near the commemorative planting."
+    ],
+    "photoTip": "Use an exterior angle that shows the building’s two levels and roofline."
+  },
+  "ang-sigaw-ng-pugad-lawin": {
+    "history": "The marker records the local commemoration of the 1896 revolutionary gathering associated with the Cry of Pugad Lawin.",
+    "features": "The inscription is the main feature. Read it closely for the version of events commemorated at this site.",
+    "route": [
+      "Arrive on Seminary Road",
+      "Find the marker within the memorial grounds",
+      "Read the plaque before returning to the street."
+    ],
+    "photoTip": "Photograph the marker square-on before taking a wider view of its setting."
+  },
+  "diocesan-shrine-of-our-lady-of-mercy": {
+    "history": "The shrine is a parish landmark in Novaliches dedicated to Our Lady of Mercy.",
+    "features": "Compare the street-facing church front with the quieter devotional space inside.",
+    "route": [
+      "Arrive on Quirino Highway",
+      "Approach the publicly accessible entrance",
+      "Visit the sanctuary only when parish activities permit."
+    ],
+    "photoTip": "Use the public approach for a full façade view outside service times."
+  },
+  "basilica-minore-de-santuario-de-san-pedro-bautista": {
+    "history": "The basilica preserves a Franciscan presence in San Francisco del Monte and bears the name of San Pedro Bautista.",
+    "features": "Look at the façade from the approach before comparing the proportions of the nave and sanctuary inside.",
+    "route": [
+      "Arrive on San Pedro Bautista Street",
+      "Stop at the façade",
+      "Enter quietly if the church is open between services."
+    ],
+    "photoTip": "Frame the whole frontage from the church approach without standing in traffic."
+  },
+  "sto-domingo-church": {
+    "history": "The Quezon City church carries on the Dominican devotion to Our Lady of La Naval de Manila.",
+    "features": "The broad frontage and tall interior work at different scales. Look at the exterior first, then the sanctuary.",
+    "route": [
+      "Approach by Quezon Avenue",
+      "Pause at the frontage",
+      "Continue to the interior when worship allows."
+    ],
+    "photoTip": "Step back within the public approach to photograph the frontage."
+  },
+  "national-shrine-of-our-lady-of-lourdes": {
+    "history": "The Lourdes shrine serves as a Capuchin parish and devotional destination in Santa Mesa Heights.",
+    "features": "Look at the entrance composition before moving to the quieter devotional areas.",
+    "route": [
+      "Enter from Kanlaon Street",
+      "Take in the church front",
+      "Follow the public route to the devotional areas if open."
+    ],
+    "photoTip": "Use a view from the church approach to keep the whole frontage in frame."
+  },
+  "national-shrine-of-our-lady-of-mount-carmel-parish": {
+    "history": "The New Manila shrine is associated with the Discalced Carmelites and devotion to Our Lady of Mount Carmel.",
+    "features": "The approach gives a clear view of the church frontage before the transition into the sanctuary.",
+    "route": [
+      "Arrive on Broadway Avenue",
+      "View the frontage",
+      "Visit the sanctuary between services if access permits."
+    ],
+    "photoTip": "Keep to public space and use the entrance axis for the exterior photograph."
+  },
+  "mira-nila-heritage-house-and-library": {
+    "history": "The Benitez family’s prewar home survives as a heritage house in Cubao.",
+    "features": "Compare the Italianate frontage with the furnished domestic rooms and the way the house opens toward its garden.",
+    "route": [
+      "Arrive at the booked time on Mariposa Street",
+      "Start with the exterior and garden",
+      "Follow the guide through the rooms and library areas included in the visit."
+    ],
+    "photoTip": "Take an angled façade shot from the garden where the tour permits photography."
+  },
+  "gateway-gallery": {
+    "history": "Gateway Gallery brings art and historical interpretation into the commercial center of Cubao.",
+    "features": "The gallery sits above street level in Gateway Tower. Read the captions alongside the historical pictures for their chronology.",
+    "route": [
+      "Find the Gateway Tower lift",
+      "Go to the fifth floor",
+      "Read the introduction then move through the current exhibition."
+    ],
+    "photoTip": "Photograph the gallery entrance sign and ask before photographing works."
+  },
+  "ateneo-art-gallery": {
+    "history": "Ateneo Art Gallery grew from a university collection of Philippine modern art and now exhibits at Areté.",
+    "features": "Look for shifts in medium and display between its gallery floors and temporary shows.",
+    "route": [
+      "Enter the campus for Areté",
+      "Go to the arts wing",
+      "Choose one exhibition first, then use remaining time for the other floors."
+    ],
+    "photoTip": "Frame the arts wing entrance from the public approach and check gallery rules inside."
+  },
+  "real-monasterio-de-la-purisima-conception-de-nuestra-madre-santa-clara-de-manila-and-church-of-our-lady-of-the-immaculate-conception": {
+    "history": "The Santa Clara monastery continues a Poor Clare tradition in Manila and Quezon City. Visitors come to its public church and devotional areas.",
+    "features": "The public church entrance marks the transition from busy Katipunan Avenue to the quieter monastery grounds.",
+    "route": [
+      "Use the signed public entrance",
+      "Visit the church and public devotional areas",
+      "Return through the same access point."
+    ],
+    "photoTip": "Use the exterior church approach and keep private convent areas out of the frame."
+  },
+  "welcome-rotonda-mabuhay-rotunda": {
+    "history": "Welcome Rotonda marks the city boundary on the approach between España Boulevard and Quezon Avenue.",
+    "features": "The monument is designed to be seen across a traffic circle. A side-on view makes the boundary setting easier to understand.",
+    "route": [
+      "Choose a public corner sidewalk",
+      "View the monument from there",
+      "Continue by local transport without crossing into the roundabout."
+    ],
+    "photoTip": "Use a longer lens from the perimeter sidewalk to isolate the monument."
+  },
+  "edsa-people-power-monument": {
+    "history": "The monument commemorates the 1986 People Power Revolution.",
+    "features": "The many figures are designed to read as a group. Step back before studying individual gestures.",
+    "route": [
+      "Arrive near the White Plains junction",
+      "Use the public pedestrian approach",
+      "Read the monument as a whole before moving on to the separate EDSA Shrine."
+    ],
+    "photoTip": "Frame the whole group from a public vantage point before taking details."
+  },
+  "the-shrine-of-mary-queen-of-peace-edsa-shrine": {
+    "history": "The shrine commemorates the events of the 1986 People Power Revolution through a place of worship at EDSA and Ortigas.",
+    "features": "The elevated church frontage and its prominent figure make the shrine visible above the junction.",
+    "route": [
+      "Approach from the Ortigas side via pedestrian routes",
+      "Stop at the exterior",
+      "Enter the worship area if services and access permit."
+    ],
+    "photoTip": "Photograph from the shrine approach and keep out of the EDSA carriageway."
+  },
+  "smart-araneta-coliseum": {
+    "history": "The Cubao arena opened in 1960 and became a major venue for sports, concerts and other large events.",
+    "features": "Its arena bowl and broad roof are best understood by comparing the exterior mass with the view from your seat.",
+    "route": [
+      "Use the gate on the ticket",
+      "Find the correct section before the event starts",
+      "Choose a signed exit toward the station afterward."
+    ],
+    "photoTip": "Photograph the entrance signage before queues form and follow event rules inside."
+  },
+  "new-frontier-theater": {
+    "history": "The New Frontier Theater is a performance venue in Cubao’s entertainment district with a restored theater identity.",
+    "features": "Look for the street marquee and the contrast between the narrow arrival frontage and the interior performance hall.",
+    "route": [
+      "Approach on General Aguinaldo Avenue",
+      "Follow the ticket entry signs",
+      "Leave time for the walk back through Araneta City after the show."
+    ],
+    "photoTip": "Photograph the marquee from the pavement before showtime without obstructing entry."
+  },
+  "farmers-market": {
+    "history": "Farmers Market is a wet-market and produce destination within Cubao’s larger commercial district.",
+    "features": "Look at the organization of produce and seafood aisles and how vendors lay out goods for quick comparison.",
+    "route": [
+      "Start at General McArthur Avenue",
+      "Walk one produce aisle before continuing to seafood",
+      "Exit toward the station or a nearby dining stop."
+    ],
+    "photoTip": "Frame the market entrance from the public corner and ask vendors before close-up photos."
+  },
+  "maginhawa-food-area": {
+    "history": "Maginhawa developed from a residential street into a food destination. Quezon City designated the street and neighboring roads as a tourism district.",
+    "features": "Notice how small storefronts and adapted houses meet the street, especially near the Malingap junction.",
+    "route": [
+      "Start near Maginhawa and Malingap",
+      "Walk to one preselected lunch stop",
+      "Use a nearby café or dessert shop to finish the circuit."
+    ],
+    "photoTip": "Photograph storefronts from the sidewalk near the junction and keep doorways clear."
+  },
+  "up-lagoon": {
+    "history": "UP’s cultural facilities office identifies the lagoon as the campus’s only body of water. Beta Epsilon donated the adjacent outdoor stage in 1983.",
+    "features": "The pond, tree canopy and open-air stage have different roles. Compare the quieter water edge with the performance area.",
+    "route": [
+      "Enter from the Osmeña Avenue side",
+      "Follow established paths beside the water",
+      "Finish near the stage area when it is open to pedestrians."
+    ],
+    "photoTip": "Use a paved path where the water reflects the canopy and keep off the wet bank."
+  }
+}
