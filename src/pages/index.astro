@@ -682,6 +682,7 @@ const faqLd = {
     <script>
       type PlanItem = { id: string; title: string; note: string };
 
+      const filipino = document.documentElement.lang === 'fil-PH';
       const STORAGE_KEY = 'trinoma-visitor-plan-v1';
       const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('.plan-toggle'));
       const panel = document.querySelector<HTMLElement>('#plan-panel');
@@ -722,7 +723,7 @@ const faqLd = {
           button.dataset.added = String(added);
           button.setAttribute('aria-pressed', String(added));
           const label = button.querySelector<HTMLElement>('.plan-label');
-          if (label) label.textContent = added ? 'Saved to my day' : 'Add to my day';
+          if (label) label.textContent = added ? (filipino ? 'Nasa plano ko na' : 'Saved to my day') : (filipino ? 'Idagdag sa plano ko' : 'Add to my day');
           const icon = button.querySelector<HTMLElement>('span[aria-hidden="true"]');
           if (icon) icon.textContent = added ? '✓' : '＋';
         });
@@ -747,16 +748,18 @@ const faqLd = {
           text.className = 'min-w-0 flex-1';
           const title = document.createElement('div');
           title.className = 'font-extrabold text-sm';
-          title.textContent = item.title;
+          const pageStop = buttons.find(button => button.dataset.planId === item.id);
+          const stopTitle = pageStop?.dataset.planTitle ?? item.title;
+          title.textContent = stopTitle;
           const note = document.createElement('div');
           note.className = 'mt-1 text-xs leading-5 text-charcoal/50';
-          note.textContent = item.note;
+          note.textContent = pageStop?.dataset.planNote ?? item.note;
           text.append(title, note);
 
           const remove = document.createElement('button');
           remove.type = 'button';
           remove.className = 'flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-charcoal/40 hover:bg-charcoal/5';
-          remove.setAttribute('aria-label', `Remove ${item.title}`);
+          remove.setAttribute('aria-label', `${filipino ? "Alisin ang" : "Remove"} ${stopTitle}`);
           remove.textContent = '×';
           remove.addEventListener('click', () => {
             plan = plan.filter((saved) => saved.id !== item.id);
