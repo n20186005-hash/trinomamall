@@ -123,6 +123,8 @@ export async function localizeSite(dir, site, dictionary) {
   }
   const file = join(dir, 'sitemap-0.xml');
   const sitemap = await readFile(file, 'utf8');
-  const entries = pages.map(({route}) => `<url><loc>${site}/fil${route}</loc></url>`).join('');
+  const entries = pages
+    .filter(({ route }) => sitemap.includes(`<loc>${site}${route}</loc>`))
+    .map(({ route }) => `<url><loc>${site}/fil${route}</loc></url>`).join('');
   await writeFile(file, sitemap.replace('</urlset>', entries + '</urlset>'));
 }

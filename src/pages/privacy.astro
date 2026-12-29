@@ -1,0 +1,22 @@
+---
+import NearbyLayout from '../components/NearbyLayout.astro';
+
+const title = "Privacy policy";
+const description = "How the TriNoma Visitor Guide uses analytics and browser storage, and what happens when you open a Klook link.";
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: title,
+  description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+<NearbyLayout {title} {description} {structuredData} noindex>
+  <article class="shell py-12 md:py-16">
+    <h1 class="font-display text-4xl">Privacy policy</h1>
+    <p class="copy mt-5 max-w-3xl leading-7">The English and Filipino homepages automatically load Google Analytics on trinomamall.com and www.trinomamall.com (measurement ID G-HXM22WWPKP). Google Analytics can use cookies and receive information about your visit and device. The nearby guides, travel map and policy pages do not load this Google Analytics tag.</p>
+    <p class="copy mt-5 max-w-3xl leading-7">Saved itinerary stops stay in this browser’s local storage. When you open an external map or a Klook booking link, the other service may receive information about the request and use its own cookies. A Klook affiliate link can tell Klook which site referred you.</p>
+    <p class="copy mt-5 max-w-3xl leading-7">You can manage or clear cookies and site storage in your browser settings. Clearing site storage may remove your saved itinerary. For booking and payment information, see Klook’s own privacy policy.</p>
+    <a class="mt-6 inline-flex min-h-11 items-center font-bold underline" href="/purchase-terms/">Optional purchase terms</a>
+  </article>
+</NearbyLayout>

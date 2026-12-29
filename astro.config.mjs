@@ -12,7 +12,7 @@ const site = 'https://trinomamall.com';
 export default defineConfig({
   ...(site ? { site } : {}),
   integrations: site ? [
-    sitemap(),
+    sitemap({ filter: page => !['/privacy/', '/purchase-terms/'].includes(new URL(page).pathname) }),
     {
       name: 'filipino-pages',
       hooks: {

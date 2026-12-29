@@ -1,0 +1,21 @@
+---
+import NearbyLayout from '../components/NearbyLayout.astro';
+
+const title = "Optional purchase terms";
+const description = "Who handles optional Klook bookings, payments, changes and refunds from this visitor guide.";
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: title,
+  description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+<NearbyLayout {title} {description} {structuredData} noindex>
+  <article class="shell py-12 md:py-16">
+    <h1 class="font-display text-4xl">Optional purchase terms</h1>
+    <p class="copy mt-5 max-w-3xl leading-7">This independent guide may earn a commission if you book through a marked Klook link. Buying a museum ticket is optional. You can visit the mall for free.</p>
+    <p class="copy mt-5 max-w-3xl leading-7">Klook and the activity provider handle the booking, admission, payments, changes and refunds under the terms shown when you book. Review your selected date, inclusions and cancellation conditions before you pay. For help with an existing booking, use the support details in your booking confirmation.</p>
+    <a class="mt-6 inline-flex min-h-11 items-center font-bold underline" href="/privacy/">Privacy policy</a>
+  </article>
+</NearbyLayout>

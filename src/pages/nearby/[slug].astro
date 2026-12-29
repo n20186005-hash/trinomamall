@@ -156,6 +156,18 @@ const visitNote = {
       <p class="copy mt-3">{admissionLabel}</p>
       {!place.fee && <a class="mt-3 inline-block font-bold underline" href={place.source}>Entry, tickets and booking</a>}
     </section>
+    {place.slug === 'sm-city-north-edsa' && (
+      <section class="rounded-[2rem] bg-white p-6 md:p-8" aria-labelledby="museum-ticket-heading">
+        <h2 id="museum-ticket-heading" class="font-display text-2xl">Optional museum ticket at SM City North EDSA</h2>
+        <p class="copy mt-3 max-w-3xl leading-7">Allow 1–2 hours for the Space &amp; Time Cube Museum on Level 5 of The Block. You can explore the mall for free without booking a museum ticket.</p>
+        <p class="copy mt-3 max-w-3xl leading-7">The self-guided ticket covers museum entry on your selected date and use of a locker. Fantasy Cinema, souvenirs, photos and personal expenses are separate. There is no guide or transfer.</p>
+        <p class="copy mt-3 max-w-3xl leading-7">Ages 0–2 enter free, and ages 3–10 qualify for the child rate. Check date availability on Klook. Tickets are non-refundable and cannot be cancelled. Emergency rescheduling requires the operator’s approval.</p>
+        <a class="mt-5 inline-flex min-h-16 w-full items-center justify-center rounded-2xl bg-canopy-900 px-4 py-3 text-center text-lg font-bold leading-tight text-white hover:bg-canopy-700 focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-canopy-900 sm:w-auto sm:min-w-72"
+          href="https://affiliate.klook.com/redirect?aid=151034&amp;aff_adid=1719822&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-PH%2Factivity%2F156908-space-time-cube-museum-ticket-in-sm-north-edsa%2F"
+          rel="sponsored">Check museum tickets on Klook</a>
+        <p class="copy mt-2 max-w-3xl text-sm leading-6">We may earn a commission if you book through this link. The link opens Klook, which may set its own cookies and handles your booking and payment.</p>
+      </section>
+    )}
     <section>
       <h2 class="font-display text-3xl">Getting there from TriNoma</h2>
       <p class="copy mt-3 max-w-3xl leading-7">{place.arrival}</p>

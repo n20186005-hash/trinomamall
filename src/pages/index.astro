@@ -202,7 +202,6 @@ const faqLd = {
     <meta name="robots" content="index,follow,max-image-preview:large" />
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
 
-    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
     <link rel="preload" as="image" href="/images/trinoma-exterior.webp" fetchpriority="high" />
 
     <meta property="og:type" content="website" />
@@ -224,13 +223,18 @@ const faqLd = {
     <script is:inline type="application/ld+json" set:html={JSON.stringify(attractionLd)}></script>
     <script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>
 
-    <!-- GA4: the only third-party script intentionally loaded by this guide. -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HXM22WWPKP');
+      if (location.hostname === 'trinomamall.com' || location.hostname === 'www.trinomamall.com') {
+        const measurementId = 'G-HXM22WWPKP';
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', measurementId);
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+        document.head.append(script);
+      }
     </script>
   </head>
   <body class="overflow-x-hidden antialiased">

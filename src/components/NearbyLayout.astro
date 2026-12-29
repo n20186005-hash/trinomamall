@@ -8,9 +8,10 @@ interface Props {
   description: string;
   photo?: string;
   structuredData: object;
+  noindex?: boolean;
 }
 
-const { title, description, photo, structuredData } = Astro.props;
+const { title, description, photo, structuredData, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
@@ -19,6 +20,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <AdSenseVerification />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {noindex && <meta name="robots" content="noindex,follow" />}
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical.href} />
