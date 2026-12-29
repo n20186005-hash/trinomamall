@@ -1,0 +1,165 @@
+---
+import NearbyLayout from '../../components/NearbyLayout.astro';
+const title = 'TriNoma travel map • Five routes through Quezon City';
+const description = 'Choose a Quezon City trip from TriNoma. Compare five routes, walking times, MRT connections and advance bookings for La Mesa and the Circle.';
+const structuredData = {
+  '@context': 'https://schema.org', '@type': 'Article',
+  name: title, description, url: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+<NearbyLayout {title} {description} {structuredData}>
+  <article class="shell guide">
+    <div class="overview">
+      <div>
+        <p class="eyebrow">Five trips from TriNoma</p>
+        <h1>TriNoma travel map for Quezon City</h1>
+        <p>Pick one loop for today. With three hours, stay by the Circle or follow the water at UP. Allow longer to compare green spaces, take the family to Cubao or head north for forest trails.</p>
+        <a href="https://maps.app.goo.gl/b6AwEDVqWVTFLGhP9">Find the starting point</a>
+      </div>
+      <figure>
+        <svg viewBox="0 0 272 312" width="408" height="468" role="img" aria-label="From TriNoma, La Mesa lies northeast beyond Banlat, the Circle and UP are east, and Cubao is southeast.">
+          <rect width="272" height="312" rx="22" fill="#fcf8e6"/>
+          <path d="M122 0 Q102 38 164 49 T272 100V0Z M0 219 Q68 193 116 236T107 312H0Z" fill="#deebcf"/>
+          <path d="M256 0Q198 30 233 44L259 34L244 16Z M194 153q12-9 20 2t-20-2" fill="#84bccc"/>
+          <path d="M21 51l5-19 5 19-5-4Z" fill="#263e24"/>
+          <g fill="none" stroke="#c1b89c" stroke-width="6" opacity=".5">
+            <path d="M10 120L98 213L185 312 M0 198L132 161L272 160 M145 153L267 54"/>
+            <circle cx="130" cy="159" r="21"/>
+          </g>
+          <g stroke-width="3" fill="none" stroke-dasharray="5 5" stroke-linecap="round">
+            <path d="M46 174Q75 132 130 155" stroke="#954627"/>
+            <path d="M47 177Q76 188 110 178T208 174" stroke="#346433"/>
+            <path d="M44 170C110 109 138 114 226 143" stroke="#136491"/>
+            <path d="M44 185C110 208 68 258 164 266" stroke="#723678"/>
+            <path d="M37 170Q40 36 212 42Q174 67 99 82" stroke="#745613"/>
+          </g>
+          <circle cx="41" cy="177" r="7" fill="#17211c"/>
+          <circle cx="212" cy="42" r="5" fill="#745613"/>
+          <circle cx="130" cy="155" r="11" fill="#954627"/><text x="130" y="160" text-anchor="middle" fill="white">1</text>
+          <circle cx="208" cy="174" r="11" fill="#346433"/><text x="208" y="179" text-anchor="middle" fill="white">2</text>
+          <circle cx="226" cy="143" r="11" fill="#136491"/><text x="226" y="148" text-anchor="middle" fill="white">3</text>
+          <circle cx="164" cy="266" r="11" fill="#723678"/><text x="164" y="271" text-anchor="middle" fill="white">4</text>
+          <circle cx="99" cy="82" r="11" fill="#745613"/><text x="99" y="87" text-anchor="middle" fill="white">5</text>
+          <text x="11" y="212">TriNoma</text>
+          <text x="86" y="107">Banlat</text>
+          <text x="139" y="27">La Mesa</text>
+          <text x="111" y="205">Circle</text>
+          <text x="165" y="106">UP Diliman</text>
+          <text x="146" y="296">Cubao</text>
+          <text x="20" y="24">N</text>
+        </svg>
+        <figcaption>North up · Districts and routes, drawn to show direction only</figcaption>
+      </figure>
+      <div class="key" aria-label="Choose a route">
+        <h2>Choose a route</h2>
+        <a href="#trip-1" style="--ink:#954627"><b>1</b><span>History inside the Circle</span><small>3–4 hours</small></a>
+        <a href="#trip-2" style="--ink:#346433"><b>2</b><span>City wildlife and trees</span><small>4–6 hours</small></a>
+        <a href="#trip-3" style="--ink:#136491"><b>3</b><span>Reflections at UP Lagoon</span><small>3–4½ hours</small></a>
+        <a href="#trip-4" style="--ink:#723678"><b>4</b><span>Cubao with children</span><small>3½–5 hours</small></a>
+        <a href="#trip-5" style="--ink:#745613"><b>5</b><span>Forest edge and old Banlat</span><small>6–9 hours</small></a>
+      </div>
+    </div>
+    <p>Travel times are planning ranges from the previous stop. Totals include a break and the trip back to TriNoma. Check traffic before setting out and allow extra time at rush hour.</p>
+    <div class="routes">
+      <section id="trip-1" style="--ink:#954627">
+        <h2><b>1</b>History inside the Circle</h2>
+        <strong>3–4 hours</strong>
+        <p>For history lovers, compare the scale of a family home, a national memorial and a presidential motorcade, all within one park.</p>
+        <ol>
+          <li><a href="/nearby/quezon-heritage-house-manuel-l-quezon/">Quezon Heritage House</a><p>Morning appointment · Ride 15–35 min to a signed Circle underpass and walk in. Spend 25–35 min in the rebuilt home. Confirm the fee when arranging entry.</p></li>
+          <li><a href="/nearby/quezon-memorial-shrine-museo-ni-manuel-quezon/">Quezon Memorial Shrine</a><p>Midmorning · Walk 5–15 min toward the three pylons. Give the memorial and museum 35–50 min. Ask at reception about gallery access before joining a queue.</p></li>
+          <li><a href="/nearby/presidential-car-museum/">Presidential Car Museum</a><p>Before lunch · Walk 5–15 min to the separate car collection. Allow 30–45 min to compare the passenger cabins. General admission is free.</p></li>
+        </ol>
+        <aside>Arrange the house first. If no slot is available, start at the shrine and keep 20–40 min for the ride home from the underpass.</aside>
+        <a href="https://quezoncity.gov.ph/place/quezon-heritage-house-manuel-l-quezon/">House appointments</a>
+      </section>
+      <section id="trip-2" style="--ink:#346433">
+        <h2><b>2</b>City wildlife and trees</h2>
+        <strong>4–6 hours</strong>
+        <p>Birders get the quietest stretch first. Move east through three different habitats, from a wooded pond to a public park and the canopy of a university avenue.</p>
+        <ol>
+          <li><a href="/nearby/ninoy-aquino-parks-and-wildlife-center/">Ninoy Aquino Parks and Wildlife Center</a><p>Early morning · Ride 15–30 min to the Quezon Avenue gate. Pay at entry and allow 50–70 min by the water. Stand back from the bank with binoculars.</p></li>
+          <li><a href="/nearby/quezon-memorial-circle/">Quezon Memorial Circle</a><p>Midmorning · Allow 15–30 min by car and on foot via an open underpass. Spend 30–45 min on shaded paths. The park grounds are free.</p></li>
+          <li><a href="/nearby/university-of-the-philippines-academic-oval/">UP Academic Oval</a><p>Late morning · Ride 15–35 min to University Avenue. Walk a shaded section for 35–55 min. Check campus access at the gate before entering the pedestrian lanes.</p></li>
+        </ol>
+        <aside>Check park entry before leaving. Bring small bills and skip any crossing of Elliptical Road at street level. Allow 25–55 min by car from UP.</aside>
+        <a href="https://quezoncity.gov.ph/place/ninoy-aquino-parks-and-wildlife-center/">Wildlife park details</a>
+      </section>
+      <section id="trip-3" style="--ink:#136491">
+        <h2><b>3</b>Reflections at UP Lagoon</h2>
+        <strong>3–4½ hours</strong>
+        <p>Quezon City is inland. For waterside photos, take the short campus walk from the open lawn to the lagoon, then look for landscapes in the museum.</p>
+        <ol>
+          <li><a href="/nearby/the-oblation/">The Oblation</a><p>Early light · Ride 20–45 min to University Avenue near Quezon Hall. Allow 15–20 min to frame the statue against the trees. Ask campus staff where visitors may stand.</p></li>
+          <li><a href="/nearby/up-lagoon/">UP Lagoon</a><p>Morning · Walk 5–15 min toward the Osmeña Avenue paths. Spend 25–40 min watching reflections from a dry path. Follow posted closures and stay out of the water.</p></li>
+          <li><a href="/nearby/up-vargas-museum/">UP Vargas Museum</a><p>Late morning · Walk 10–20 min toward Roxas Avenue. Allow 45–60 min for one exhibition. Check admission fees and group arrangements before visiting.</p></li>
+        </ol>
+        <aside>Check exhibition dates first. If the ground is wet, go straight to the museum along paved paths. Budget 25–55 min for the return ride.</aside>
+        <a href="https://quezoncity.gov.ph/place/up-vargas-museum/">Museum visitor information</a>
+      </section>
+      <section id="trip-4" style="--ink:#723678">
+        <h2><b>4</b>Cubao with children</h2>
+        <strong>3½–5 hours</strong>
+        <p>For families who prefer trains, use the arena as a landmark between a fruit hunt and a cool indoor art stop.</p>
+        <ol>
+          <li><a href="/nearby/farmers-market/">Farmers Market Cubao</a><p>Morning · Allow 30–50 min to walk to MRT-3 North Avenue, ride south to Araneta Center–Cubao and walk to the market. Pick a fruit together in 20–30 min. Pay vendors directly.</p></li>
+          <li><a href="/nearby/smart-araneta-coliseum/">Smart Araneta Coliseum</a><p>Midmorning · Walk 5–15 min toward the Big Dome. Spend 10–15 min spotting the rounded roof from outside. Only plan to go inside with the right event ticket.</p></li>
+          <li><a href="https://aranetacity.com/news-article/gateway-gallery-rebrands-as-the-gallery-at-gateway-mall-2">The Gallery at Gateway Mall 2</a><p>Near lunch · Walk 5–15 min and take the lift to Level 4 opposite World Kitchens. Allow 35–55 min. Ask about current exhibits and entry terms at the desk.</p></li>
+        </ol>
+        <aside>Gateway Gallery moved in 2026. Follow the new mall directions below even if an older guide points to Gateway Tower. Check group visits ahead and allow 35–60 min back by MRT before event crowds leave.</aside>
+        <a href="https://www.aranetacity.com/news-article/gateway-gallery-is-now-the-gallery">New gallery location</a>
+      </section>
+      <section id="trip-5" style="--ink:#745613">
+        <h2><b>5</b>Forest edge and old Banlat</h2>
+        <strong>6–9 hours</strong>
+        <p>A full day for walkers who want a taste of the countryside on the northern edge of the city. Start at the forest and break the journey home in Banlat.</p>
+        <ol>
+          <li><a href="/nearby/la-mesa-eco-park/">La Mesa Ecopark</a><p>Early booked entry · Ride 50–100 min to the public park gate in Greater Lagro. Spend 90–120 min walking open trails. Reserve ahead and bring ID for resident rates.</p></li>
+          <li><a href="/nearby/melchora-tandang-sora-aquino-national-shrine/">Tandang Sora National Shrine</a><p>After an early lunch · Ride 35–75 min to Banlat Road. Allow 20–30 min for the outdoor memorial to Melchora Aquino. Entry to the shrine is free.</p></li>
+          <li><a href="/nearby/tandang-sora-womens-museum/">Tandang Sora Women’s Museum</a><p>Early afternoon · Walk 2–5 min within the shrine grounds. Leave 35–50 min for the displays on women’s lives. Museum fees are separate and concessions require ID.</p></li>
+        </ol>
+        <aside>Confirm the park slot before arranging a car. Use the ecopark gate, never the dam. If traffic threatens museum closing time, stay longer in the forest and ride straight back. Allow 25–60 min from Banlat.</aside>
+        <a href="https://quezoncity.gov.ph/place/la-mesa-eco-park/">La Mesa reservations</a>
+      </section>
+      <section>
+        <h2>Before you leave North Avenue</h2>
+        <p>Walk early in the hotter dry months. During rainy months, check the forecast before a forest trip and switch to Cubao if paths are muddy.</p>
+        <p>Check passport and visa rules for your nationality. Save copies of insurance, tickets and gate locations offline. Test mobile data before requesting a ride.</p>
+        <p>Carry pesos for fares and markets. Ask before paying by card or adding a tip where service is included. Check charger voltage and plug fit at your hotel.</p>
+        <p>Keep bags zipped on trains, dress respectfully at memorials and ask before photographing people. Call 911 for emergencies.</p>
+        <a href="https://www.pagasa.dost.gov.ph/">Weather forecast</a>
+        <a href="https://pcssd.gov.ph/emergency">Emergency numbers</a>
+      </section>
+    </div>
+    <h2>Questions about day trips</h2>
+    <h3>Which route fits a short gap before dinner?</h3><p>Choose the Circle. With less than three hours, see the pylons and one open museum, then return before the evening commute.</p>
+    <h3>Can we do a trip without hiring a car?</h3><p>Yes. The Cubao route uses MRT-3 in both directions. Check the return service before staying for an evening show.</p>
+    <h3>Can we walk in at La Mesa?</h3><p>Plan on advance registration through Manila Water Foundation. Wait for confirmation before leaving TriNoma. Try the city parks if slots are full.</p>
+    <h3>How does the lagoon walk differ from the food route?</h3><p>Stay on campus for reflections and art. For a meal on Maginhawa Street, use the separate half-day itinerary.</p>
+    <a href="/nearby/maginhawa-up-diliman-half-day/">Food walk on Maginhawa and at UP</a>
+  </article>
+</NearbyLayout>
+<style>
+  .guide {padding-block:3rem; line-height:1.65; overflow-wrap:anywhere}
+  .overview,.routes {display:grid; gap:1.25rem; margin-block:1.5rem}
+  .overview {align-items:center}
+  svg {display:block; width:100%; height:auto; max-width:408px; margin:auto; font:bold 15px system-ui}
+  figcaption {text-align:center; margin-top:.65rem; font-size:.92rem}
+  h1,h2,h3 {font: bold 1.75rem/1.16 Georgia,serif; margin-block:.7rem}
+  h1 {font-size:clamp(2.15rem,4vw,3.4rem)}
+  h3 {font-size:1.3rem; margin-top:1.6rem}
+  p,aside {margin:.5rem 0 1rem; max-width:75ch}
+  section {padding:clamp(1rem,2.5vw,2rem); border-radius:1.4rem; background:white; border-top:5px solid var(--ink,#263e24)}
+  ol {list-style:decimal; padding-left:1.35rem}
+  aside {background:#f4f8f1; padding:1rem; border-radius:1rem}
+  a {display:flex; align-items:center; min-height:48px; font-weight:700; color:#2d4a2a; text-decoration:underline; text-underline-offset:4px}
+  a:focus-visible {outline:3px solid #136491; outline-offset:2px}
+  b {display:inline-grid; place-items:center; width:2rem; height:2rem; border-radius:50%; font:bold 1rem system-ui; color:white; background:var(--ink); margin-right:.5rem; vertical-align:middle}
+  .key a {display:grid; grid-template-columns:auto 1fr; padding:.6rem 0; color:var(--ink); border-bottom:1px dashed currentColor; text-decoration:none}
+  .key a:hover span {text-decoration:underline}
+  .key b {grid-row:span 2}
+  small {font-size:.9rem}
+  @media (min-width:760px) {.routes,.overview {grid-template-columns:1fr 1fr} .key {grid-column:1/-1}}
+  @media (min-width:1050px) {.overview {grid-template-columns:1fr 1fr 1fr} .key {grid-column:auto}}
+</style>
+
